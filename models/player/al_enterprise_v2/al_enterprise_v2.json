@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 240,
+							"texid": 0
+						}
+					],
 					"name": "null",
 					"polys": 240,
 					"verts": 126
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1480,
+							"texid": 1
+						}
+					],
 					"name": "1",
 					"polys": 1480,
 					"verts": 768
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2964,
+							"texid": 1
+						}
+					],
 					"name": "2",
 					"polys": 2964,
 					"verts": 1616
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2118,
+							"texid": 1
+						}
+					],
 					"name": "3",
 					"polys": 2118,
 					"verts": 1103
@@ -65,6 +89,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 542,
+							"texid": 2
+						}, 
+						{
+							"polys": 396,
+							"texid": 1
+						}
+					],
 					"name": "4",
 					"polys": 938,
 					"verts": 578
@@ -75,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2290,
+							"texid": 1
+						}
+					],
 					"name": "5",
 					"polys": 2290,
 					"verts": 1145
@@ -85,6 +125,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2016,
+							"texid": 1
+						}
+					],
 					"name": "6",
 					"polys": 2016,
 					"verts": 1024
@@ -95,6 +141,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2644,
+							"texid": 3
+						}
+					],
 					"name": "7",
 					"polys": 2644,
 					"verts": 1341
@@ -105,6 +157,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2464,
+							"texid": 4
+						}, 
+						{
+							"polys": 56,
+							"texid": 5
+						}
+					],
 					"name": "8",
 					"polys": 2520,
 					"verts": 1351
@@ -115,6 +177,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1934,
+							"texid": 1
+						}
+					],
 					"name": "9",
 					"polys": 1934,
 					"verts": 984

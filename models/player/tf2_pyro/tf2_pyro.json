@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 502,
+							"texid": 0
+						}
+					],
 					"name": "pyro",
 					"polys": 502,
 					"verts": 282

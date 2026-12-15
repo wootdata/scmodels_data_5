@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 258,
+							"texid": 0
+						}, 
+						{
+							"polys": 76,
+							"texid": 1
+						}, 
+						{
+							"polys": 438,
+							"texid": 2
+						}, 
+						{
+							"polys": 243,
+							"texid": 3
+						}, 
+						{
+							"polys": 162,
+							"texid": 4
+						}, 
+						{
+							"polys": 70,
+							"texid": 5
+						}, 
+						{
+							"polys": 24,
+							"texid": 6
+						}
+					],
 					"name": "hanz",
 					"polys": 1271,
 					"verts": 666

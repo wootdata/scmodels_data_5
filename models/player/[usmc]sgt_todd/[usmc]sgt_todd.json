@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 964,
+							"texid": 0
+						}, 
+						{
+							"polys": 608,
+							"texid": 1
+						}
+					],
 					"name": "USMC_Body_legs",
 					"polys": 1572,
 					"verts": 402
@@ -30,6 +40,60 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 192,
+							"texid": 2
+						}, 
+						{
+							"polys": 950,
+							"texid": 3
+						}, 
+						{
+							"polys": 102,
+							"texid": 4
+						}, 
+						{
+							"polys": 68,
+							"texid": 5
+						}, 
+						{
+							"polys": 68,
+							"texid": 6
+						}, 
+						{
+							"polys": 220,
+							"texid": 7
+						}, 
+						{
+							"polys": 360,
+							"texid": 8
+						}, 
+						{
+							"polys": 340,
+							"texid": 9
+						}, 
+						{
+							"polys": 126,
+							"texid": 10
+						}, 
+						{
+							"polys": 876,
+							"texid": 11
+						}, 
+						{
+							"polys": 852,
+							"texid": 12
+						}, 
+						{
+							"polys": 844,
+							"texid": 13
+						}, 
+						{
+							"polys": 122,
+							"texid": 14
+						}
+					],
 					"name": "USMC_Body_torso2",
 					"polys": 5120,
 					"verts": 1025
@@ -40,6 +104,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 992,
+							"texid": 15
+						}, 
+						{
+							"polys": 16,
+							"texid": 16
+						}, 
+						{
+							"polys": 60,
+							"texid": 17
+						}, 
+						{
+							"polys": 108,
+							"texid": 18
+						}, 
+						{
+							"polys": 882,
+							"texid": 19
+						}, 
+						{
+							"polys": 448,
+							"texid": 20
+						}, 
+						{
+							"polys": 330,
+							"texid": 21
+						}, 
+						{
+							"polys": 18,
+							"texid": 22
+						}, 
+						{
+							"polys": 116,
+							"texid": 23
+						}, 
+						{
+							"polys": 116,
+							"texid": 24
+						}
+					],
 					"name": "USMC_head1",
 					"polys": 3086,
 					"verts": 1537
@@ -50,6 +156,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 639,
+							"texid": 25
+						}, 
+						{
+							"polys": 656,
+							"texid": 26
+						}, 
+						{
+							"polys": 10,
+							"texid": 27
+						}, 
+						{
+							"polys": 500,
+							"texid": 28
+						}, 
+						{
+							"polys": 240,
+							"texid": 29
+						}, 
+						{
+							"polys": 120,
+							"texid": 30
+						}, 
+						{
+							"polys": 192,
+							"texid": 2
+						}, 
+						{
+							"polys": 250,
+							"texid": 31
+						}, 
+						{
+							"polys": 590,
+							"texid": 32
+						}
+					],
 					"name": "USMC_PlateCarrier_Todd",
 					"polys": 3197,
 					"verts": 1629

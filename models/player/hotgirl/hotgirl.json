@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 186,
+							"texid": 0
+						}, 
+						{
+							"polys": 696,
+							"texid": 1
+						}
+					],
 					"name": "angelina",
 					"polys": 882,
 					"verts": 403

@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 630,
+							"texid": 0
+						}
+					],
 					"name": "Scream",
 					"polys": 630,
 					"verts": 334

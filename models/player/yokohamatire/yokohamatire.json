@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 120,
+							"texid": 0
+						}, 
+						{
+							"polys": 120,
+							"texid": 1
+						}, 
+						{
+							"polys": 96,
+							"texid": 2
+						}, 
+						{
+							"polys": 24,
+							"texid": 3
+						}
+					],
 					"name": "yokohamatire_ref",
 					"polys": 360,
 					"verts": 195

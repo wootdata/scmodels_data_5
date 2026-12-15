@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2767,
+							"texid": 0
+						}, 
+						{
+							"polys": 96,
+							"texid": 1
+						}, 
+						{
+							"polys": 504,
+							"texid": 2
+						}, 
+						{
+							"polys": 120,
+							"texid": 3
+						}
+					],
 					"name": "bunny",
 					"polys": 3487,
 					"verts": 1856

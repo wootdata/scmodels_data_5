@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 726,
+							"texid": 0
+						}, 
+						{
+							"polys": 100,
+							"texid": 1
+						}, 
+						{
+							"polys": 24,
+							"texid": 2
+						}, 
+						{
+							"polys": 513,
+							"texid": 3
+						}
+					],
 					"name": "lbarney_reference",
 					"polys": 1363,
 					"verts": 719

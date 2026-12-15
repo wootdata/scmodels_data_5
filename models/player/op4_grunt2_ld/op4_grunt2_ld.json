@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 42,
+							"texid": 0
+						}, 
+						{
+							"polys": 197,
+							"texid": 1
+						}, 
+						{
+							"polys": 56,
+							"texid": 2
+						}, 
+						{
+							"polys": 101,
+							"texid": 3
+						}, 
+						{
+							"polys": 68,
+							"texid": 4
+						}, 
+						{
+							"polys": 113,
+							"texid": 5
+						}, 
+						{
+							"polys": 124,
+							"texid": 6
+						}
+					],
 					"name": "OP4_Grunt2_Ref",
 					"polys": 701,
 					"verts": 355

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 240,
+							"texid": 0
+						}
+					],
 					"name": "null",
 					"polys": 240,
 					"verts": 126
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 858,
+							"texid": 1
+						}
+					],
 					"name": "1",
 					"polys": 858,
 					"verts": 498
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2468,
+							"texid": 1
+						}
+					],
 					"name": "2",
 					"polys": 2468,
 					"verts": 1241
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2468,
+							"texid": 1
+						}
+					],
 					"name": "3",
 					"polys": 2468,
 					"verts": 1241
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1606,
+							"texid": 1
+						}
+					],
 					"name": "4",
 					"polys": 1606,
 					"verts": 899
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1744,
+							"texid": 2
+						}
+					],
 					"name": "5",
 					"polys": 1744,
 					"verts": 876
@@ -85,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3216,
+							"texid": 3
+						}
+					],
 					"name": "6",
 					"polys": 3216,
 					"verts": 1696
@@ -95,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1890,
+							"texid": 1
+						}
+					],
 					"name": "7",
 					"polys": 1890,
 					"verts": 1106
@@ -105,6 +153,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3716,
+							"texid": 2
+						}
+					],
 					"name": "9",
 					"polys": 3716,
 					"verts": 1958
@@ -115,6 +169,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1594,
+							"texid": 1
+						}
+					],
 					"name": "11",
 					"polys": 1594,
 					"verts": 842
@@ -125,6 +185,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2126,
+							"texid": 3
+						}
+					],
 					"name": "12",
 					"polys": 2126,
 					"verts": 1114
@@ -135,6 +201,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2334,
+							"texid": 1
+						}, 
+						{
+							"polys": 1048,
+							"texid": 2
+						}
+					],
 					"name": "14",
 					"polys": 3382,
 					"verts": 1913
@@ -145,6 +221,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1478,
+							"texid": 4
+						}
+					],
 					"name": "back",
 					"polys": 1478,
 					"verts": 857
@@ -155,6 +237,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 16,
+							"texid": 5
+						}
+					],
 					"name": "Nu beard",
 					"polys": 16,
 					"verts": 14
@@ -165,6 +253,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 97,
+							"texid": 5
+						}
+					],
 					"name": "Nu Camera",
 					"polys": 97,
 					"verts": 65
@@ -175,6 +269,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 458,
+							"texid": 6
+						}
+					],
 					"name": "Nu crouch",
 					"polys": 458,
 					"verts": 275
@@ -185,6 +285,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 106,
+							"texid": 7
+						}, 
+						{
+							"polys": 13,
+							"texid": 8
+						}
+					],
 					"name": "Nu left shins",
 					"polys": 119,
 					"verts": 73
@@ -195,6 +305,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 124,
+							"texid": 7
+						}
+					],
 					"name": "Nu right shins",
 					"polys": 124,
 					"verts": 66
@@ -205,6 +321,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 442,
+							"texid": 9
+						}, 
+						{
+							"polys": 2,
+							"texid": 6
+						}
+					],
 					"name": "Nu Torso",
 					"polys": 444,
 					"verts": 279
@@ -215,6 +341,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 77,
+							"texid": 5
+						}
+					],
 					"name": "Nu v fin",
 					"polys": 77,
 					"verts": 52
@@ -225,6 +357,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 66,
+							"texid": 5
+						}
+					],
 					"name": "Nu vulcan 1",
 					"polys": 66,
 					"verts": 40
@@ -235,6 +373,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 69,
+							"texid": 5
+						}
+					],
 					"name": "Nu vulcan 2",
 					"polys": 69,
 					"verts": 44

@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 723,
+							"texid": 0
+						}, 
+						{
+							"polys": 210,
+							"texid": 1
+						}, 
+						{
+							"polys": 197,
+							"texid": 2
+						}, 
+						{
+							"polys": 162,
+							"texid": 3
+						}, 
+						{
+							"polys": 80,
+							"texid": 4
+						}
+					],
 					"name": "HEV_male_torso_reference3",
 					"polys": 1372,
 					"verts": 703
@@ -35,6 +57,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 172,
+							"texid": 5
+						}, 
+						{
+							"polys": 600,
+							"texid": 6
+						}, 
+						{
+							"polys": 395,
+							"texid": 7
+						}, 
+						{
+							"polys": 129,
+							"texid": 8
+						}, 
+						{
+							"polys": 1801,
+							"texid": 9
+						}, 
+						{
+							"polys": 128,
+							"texid": 10
+						}, 
+						{
+							"polys": 64,
+							"texid": 11
+						}, 
+						{
+							"polys": 218,
+							"texid": 12
+						}
+					],
 					"name": "HEV_barney_head_reference3",
 					"polys": 3507,
 					"verts": 1723
@@ -45,6 +101,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 956,
+							"texid": 0
+						}, 
+						{
+							"polys": 507,
+							"texid": 1
+						}, 
+						{
+							"polys": 44,
+							"texid": 2
+						}, 
+						{
+							"polys": 11,
+							"texid": 6
+						}
+					],
 					"name": "HEV_male_legs_reference2",
 					"polys": 1518,
 					"verts": 771
@@ -55,6 +129,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2728,
+							"texid": 13
+						}
+					],
 					"name": "armleg",
 					"polys": 2728,
 					"verts": 1420
@@ -65,6 +145,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 444,
+							"texid": 13
+						}
+					],
 					"name": "neck",
 					"polys": 444,
 					"verts": 233
@@ -75,6 +161,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1200,
+							"texid": 6
+						}, 
+						{
+							"polys": 224,
+							"texid": 14
+						}, 
+						{
+							"polys": 62,
+							"texid": 15
+						}
+					],
 					"name": "HEV_male_beltholster_reference",
 					"polys": 1486,
 					"verts": 251

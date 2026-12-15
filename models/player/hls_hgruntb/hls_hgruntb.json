@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 902,
+							"texid": 0
+						}, 
+						{
+							"polys": 196,
+							"texid": 1
+						}, 
+						{
+							"polys": 596,
+							"texid": 2
+						}, 
+						{
+							"polys": 196,
+							"texid": 3
+						}, 
+						{
+							"polys": 385,
+							"texid": 4
+						}, 
+						{
+							"polys": 20,
+							"texid": 5
+						}, 
+						{
+							"polys": 1066,
+							"texid": 6
+						}, 
+						{
+							"polys": 88,
+							"texid": 7
+						}, 
+						{
+							"polys": 214,
+							"texid": 8
+						}
+					],
 					"name": "hgrunt",
 					"polys": 3663,
 					"verts": 1931

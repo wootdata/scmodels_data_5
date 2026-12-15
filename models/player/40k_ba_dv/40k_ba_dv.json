@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 470,
+							"texid": 0
+						}
+					],
 					"name": "body",
 					"polys": 470,
 					"verts": 261
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 660,
+							"texid": 0
+						}
+					],
 					"name": "sm",
 					"polys": 660,
 					"verts": 359
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 180,
+							"texid": 0
+						}
+					],
 					"name": "leg",
 					"polys": 180,
 					"verts": 90
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 124,
+							"texid": 0
+						}
+					],
 					"name": "foot",
 					"polys": 124,
 					"verts": 72
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 360,
+							"texid": 0
+						}
+					],
 					"name": "arm",
 					"polys": 360,
 					"verts": 184
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 509,
+							"texid": 0
+						}
+					],
 					"name": "back",
 					"polys": 509,
 					"verts": 330
@@ -85,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 408,
+							"texid": 1
+						}
+					],
 					"name": "pu",
 					"polys": 408,
 					"verts": 228

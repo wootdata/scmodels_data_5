@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 471,
+							"texid": 0
+						}, 
+						{
+							"polys": 604,
+							"texid": 1
+						}, 
+						{
+							"polys": 508,
+							"texid": 2
+						}, 
+						{
+							"polys": 62,
+							"texid": 3
+						}, 
+						{
+							"polys": 463,
+							"texid": 4
+						}, 
+						{
+							"polys": 448,
+							"texid": 5
+						}
+					],
 					"name": "Player_Model_FlatShade",
 					"polys": 2556,
 					"verts": 1356

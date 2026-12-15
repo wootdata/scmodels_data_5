@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 216,
+							"texid": 0
+						}, 
+						{
+							"polys": 1398,
+							"texid": 1
+						}, 
+						{
+							"polys": 1050,
+							"texid": 2
+						}, 
+						{
+							"polys": 208,
+							"texid": 3
+						}
+					],
 					"name": "hair ,hands,eye y cinturon",
 					"polys": 2872,
 					"verts": 1695
@@ -35,6 +53,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2722,
+							"texid": 4
+						}
+					],
 					"name": "head",
 					"polys": 2722,
 					"verts": 1404
@@ -45,6 +69,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1584,
+							"texid": 5
+						}
+					],
 					"name": "legs",
 					"polys": 1584,
 					"verts": 843
@@ -55,6 +85,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2328,
+							"texid": 6
+						}
+					],
 					"name": "torso",
 					"polys": 2328,
 					"verts": 1213

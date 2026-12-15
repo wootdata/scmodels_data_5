@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 690,
+							"texid": 0
+						}
+					],
 					"name": "Kaela",
 					"polys": 690,
 					"verts": 323

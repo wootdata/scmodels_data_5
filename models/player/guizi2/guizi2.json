@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2084,
+							"texid": 0
+						}, 
+						{
+							"polys": 998,
+							"texid": 1
+						}, 
+						{
+							"polys": 228,
+							"texid": 2
+						}
+					],
 					"name": "modchina_FK_XIAORIBEN",
 					"polys": 3310,
 					"verts": 1760
@@ -35,6 +49,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 84,
+							"texid": 3
+						}, 
+						{
+							"polys": 168,
+							"texid": 4
+						}, 
+						{
+							"polys": 168,
+							"texid": 5
+						}, 
+						{
+							"polys": 168,
+							"texid": 6
+						}, 
+						{
+							"polys": 48,
+							"texid": 7
+						}
+					],
 					"name": "modchina_FK_XIAORIBEN2",
 					"polys": 636,
 					"verts": 326

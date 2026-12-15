@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 84,
+							"texid": 0
+						}, 
+						{
+							"polys": 310,
+							"texid": 1
+						}, 
+						{
+							"polys": 16,
+							"texid": 2
+						}, 
+						{
+							"polys": 44,
+							"texid": 3
+						}, 
+						{
+							"polys": 58,
+							"texid": 4
+						}, 
+						{
+							"polys": 78,
+							"texid": 5
+						}, 
+						{
+							"polys": 42,
+							"texid": 6
+						}, 
+						{
+							"polys": 6,
+							"texid": 7
+						}, 
+						{
+							"polys": 8,
+							"texid": 8
+						}
+					],
 					"name": "dave",
 					"polys": 646,
 					"verts": 343

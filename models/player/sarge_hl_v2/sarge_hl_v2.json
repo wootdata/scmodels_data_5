@@ -25,6 +25,64 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 75,
+							"texid": 0
+						}, 
+						{
+							"polys": 196,
+							"texid": 1
+						}, 
+						{
+							"polys": 123,
+							"texid": 2
+						}, 
+						{
+							"polys": 327,
+							"texid": 3
+						}, 
+						{
+							"polys": 586,
+							"texid": 4
+						}, 
+						{
+							"polys": 12,
+							"texid": 5
+						}, 
+						{
+							"polys": 136,
+							"texid": 6
+						}, 
+						{
+							"polys": 196,
+							"texid": 7
+						}, 
+						{
+							"polys": 382,
+							"texid": 8
+						}, 
+						{
+							"polys": 95,
+							"texid": 9
+						}, 
+						{
+							"polys": 36,
+							"texid": 10
+						}, 
+						{
+							"polys": 12,
+							"texid": 11
+						}, 
+						{
+							"polys": 902,
+							"texid": 12
+						}, 
+						{
+							"polys": 598,
+							"texid": 13
+						}
+					],
 					"name": "Sarge_HL_Steel",
 					"polys": 3676,
 					"verts": 1987

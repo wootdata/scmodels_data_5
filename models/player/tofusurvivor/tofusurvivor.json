@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 394,
+							"texid": 0
+						}, 
+						{
+							"polys": 2,
+							"texid": 1
+						}, 
+						{
+							"polys": 2,
+							"texid": 2
+						}, 
+						{
+							"polys": 2,
+							"texid": 3
+						}, 
+						{
+							"polys": 2,
+							"texid": 4
+						}, 
+						{
+							"polys": 4,
+							"texid": 5
+						}, 
+						{
+							"polys": 58,
+							"texid": 6
+						}, 
+						{
+							"polys": 2,
+							"texid": 7
+						}
+					],
 					"name": "tc_tofu",
 					"polys": 466,
 					"verts": 253

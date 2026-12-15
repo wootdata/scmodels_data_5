@@ -20,6 +20,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 204,
+							"texid": 0
+						}, 
+						{
+							"polys": 92,
+							"texid": 1
+						}, 
+						{
+							"polys": 87,
+							"texid": 2
+						}, 
+						{
+							"polys": 72,
+							"texid": 3
+						}, 
+						{
+							"polys": 154,
+							"texid": 4
+						}, 
+						{
+							"polys": 88,
+							"texid": 5
+						}, 
+						{
+							"polys": 126,
+							"texid": 6
+						}, 
+						{
+							"polys": 20,
+							"texid": 7
+						}, 
+						{
+							"polys": 39,
+							"texid": 8
+						}
+					],
 					"name": "swat1_template_gsg9",
 					"polys": 882,
 					"verts": 454
@@ -30,11 +68,46 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 204,
+							"texid": 0
+						}, 
+						{
+							"polys": 95,
+							"texid": 1
+						}, 
+						{
+							"polys": 32,
+							"texid": 8
+						}, 
+						{
+							"polys": 87,
+							"texid": 2
+						}, 
+						{
+							"polys": 72,
+							"texid": 3
+						}, 
+						{
+							"polys": 154,
+							"texid": 4
+						}, 
+						{
+							"polys": 88,
+							"texid": 5
+						}, 
+						{
+							"polys": 48,
+							"texid": 9
+						}
+					],
 					"name": "swat1_template_gsg9_pack",
 					"polys": 780,
 					"verts": 403

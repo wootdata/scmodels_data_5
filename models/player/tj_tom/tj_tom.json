@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1078,
+							"texid": 0
+						}
+					],
 					"name": "tom_body",
 					"polys": 1078,
 					"verts": 548
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2336,
+							"texid": 0
+						}
+					],
 					"name": "tom_head",
 					"polys": 2336,
 					"verts": 1230
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1006,
+							"texid": 0
+						}
+					],
 					"name": "tom_down",
 					"polys": 1006,
 					"verts": 512

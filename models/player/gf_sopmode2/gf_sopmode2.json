@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1513,
+							"texid": 0
+						}
+					],
 					"name": "Hair_f",
 					"polys": 1513,
 					"verts": 877
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1563,
+							"texid": 0
+						}
+					],
 					"name": "Hair_b",
 					"polys": 1563,
 					"verts": 873
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1506,
+							"texid": 1
+						}
+					],
 					"name": "Head1",
 					"polys": 1506,
 					"verts": 886
@@ -55,6 +73,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 800,
+							"texid": 1
+						}, 
+						{
+							"polys": 256,
+							"texid": 2
+						}, 
+						{
+							"polys": 596,
+							"texid": 0
+						}
+					],
 					"name": "Head2",
 					"polys": 1652,
 					"verts": 958
@@ -65,6 +97,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3296,
+							"texid": 3
+						}
+					],
 					"name": "Arm",
 					"polys": 3296,
 					"verts": 1668
@@ -75,6 +113,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2248,
+							"texid": 4
+						}
+					],
 					"name": "Body",
 					"polys": 2248,
 					"verts": 1167
@@ -85,6 +129,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 208,
+							"texid": 4
+						}, 
+						{
+							"polys": 1376,
+							"texid": 5
+						}
+					],
 					"name": "op1",
 					"polys": 1584,
 					"verts": 804
@@ -95,6 +149,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2150,
+							"texid": 4
+						}
+					],
 					"name": "op2",
 					"polys": 2150,
 					"verts": 1137
@@ -105,6 +165,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 680,
+							"texid": 5
+						}
+					],
 					"name": "Skirt",
 					"polys": 680,
 					"verts": 340
@@ -115,6 +181,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2088,
+							"texid": 3
+						}
+					],
 					"name": "Leg",
 					"polys": 2088,
 					"verts": 1079

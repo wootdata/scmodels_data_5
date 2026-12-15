@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 492,
+							"texid": 0
+						}, 
+						{
+							"polys": 768,
+							"texid": 1
+						}, 
+						{
+							"polys": 354,
+							"texid": 2
+						}, 
+						{
+							"polys": 448,
+							"texid": 3
+						}, 
+						{
+							"polys": 116,
+							"texid": 4
+						}
+					],
 					"name": "comrade",
 					"polys": 2178,
 					"verts": 1093
@@ -35,6 +57,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 506,
+							"texid": 5
+						}, 
+						{
+							"polys": 1578,
+							"texid": 6
+						}, 
+						{
+							"polys": 91,
+							"texid": 7
+						}
+					],
 					"name": "head",
 					"polys": 2175,
 					"verts": 1252

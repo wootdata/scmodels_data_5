@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1316,
+							"texid": 0
+						}, 
+						{
+							"polys": 1602,
+							"texid": 1
+						}
+					],
 					"name": "new_daniel_chest",
 					"polys": 2918,
 					"verts": 1556
@@ -35,6 +45,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 64,
+							"texid": 1
+						}, 
+						{
+							"polys": 288,
+							"texid": 0
+						}
+					],
 					"name": "new_daniel_bfaces",
 					"polys": 352,
 					"verts": 235
@@ -45,6 +65,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1418,
+							"texid": 0
+						}, 
+						{
+							"polys": 206,
+							"texid": 1
+						}
+					],
 					"name": "new_daniel_legs_fix",
 					"polys": 1624,
 					"verts": 955

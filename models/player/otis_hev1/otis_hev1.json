@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 143,
+							"texid": 0
+						}, 
+						{
+							"polys": 33,
+							"texid": 1
+						}, 
+						{
+							"polys": 50,
+							"texid": 2
+						}, 
+						{
+							"polys": 25,
+							"texid": 3
+						}
+					],
 					"name": "otis_HEV_head_reference",
 					"polys": 251,
 					"verts": 134
@@ -35,6 +53,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1170,
+							"texid": 4
+						}, 
+						{
+							"polys": 636,
+							"texid": 5
+						}, 
+						{
+							"polys": 44,
+							"texid": 6
+						}, 
+						{
+							"polys": 22,
+							"texid": 0
+						}
+					],
 					"name": "otis_HEV_male_legs_reference",
 					"polys": 1872,
 					"verts": 944
@@ -45,6 +81,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1070,
+							"texid": 4
+						}, 
+						{
+							"polys": 372,
+							"texid": 5
+						}, 
+						{
+							"polys": 285,
+							"texid": 6
+						}, 
+						{
+							"polys": 324,
+							"texid": 7
+						}, 
+						{
+							"polys": 80,
+							"texid": 8
+						}
+					],
 					"name": "otis_HEV_male_torso_reference",
 					"polys": 2131,
 					"verts": 1085

@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3131,
+							"texid": 1
+						}
+					],
 					"name": "Plutia1",
 					"polys": 3131,
 					"verts": 1641
@@ -14,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 855,
+							"texid": 0
+						}
+					],
 					"name": "Plutia1_1",
 					"polys": 855,
 					"verts": 460
@@ -24,6 +36,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2523,
+							"texid": 2
+						}, 
+						{
+							"polys": 42,
+							"texid": 0
+						}, 
+						{
+							"polys": 620,
+							"texid": 1
+						}
+					],
 					"name": "Plutia2",
 					"polys": 3185,
 					"verts": 1554
@@ -34,6 +60,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2408,
+							"texid": 2
+						}, 
+						{
+							"polys": 278,
+							"texid": 1
+						}
+					],
 					"name": "Plutia3",
 					"polys": 2686,
 					"verts": 1387
@@ -44,6 +80,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3554,
+							"texid": 2
+						}, 
+						{
+							"polys": 32,
+							"texid": 1
+						}
+					],
 					"name": "Plutia4",
 					"polys": 3586,
 					"verts": 1776
@@ -54,6 +100,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2384,
+							"texid": 2
+						}
+					],
 					"name": "Plutia5",
 					"polys": 2384,
 					"verts": 1209
@@ -64,6 +116,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 687,
+							"texid": 0
+						}, 
+						{
+							"polys": 3036,
+							"texid": 1
+						}
+					],
 					"name": "Plutia6",
 					"polys": 3723,
 					"verts": 1945
@@ -74,6 +136,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1554,
+							"texid": 0
+						}, 
+						{
+							"polys": 1987,
+							"texid": 1
+						}
+					],
 					"name": "Plutia7",
 					"polys": 3541,
 					"verts": 1925

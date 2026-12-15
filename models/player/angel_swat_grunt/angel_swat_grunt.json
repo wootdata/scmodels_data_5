@@ -25,6 +25,64 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 610,
+							"texid": 0
+						}, 
+						{
+							"polys": 516,
+							"texid": 1
+						}, 
+						{
+							"polys": 52,
+							"texid": 2
+						}, 
+						{
+							"polys": 64,
+							"texid": 3
+						}, 
+						{
+							"polys": 800,
+							"texid": 4
+						}, 
+						{
+							"polys": 206,
+							"texid": 5
+						}, 
+						{
+							"polys": 54,
+							"texid": 6
+						}, 
+						{
+							"polys": 24,
+							"texid": 7
+						}, 
+						{
+							"polys": 182,
+							"texid": 8
+						}, 
+						{
+							"polys": 12,
+							"texid": 9
+						}, 
+						{
+							"polys": 16,
+							"texid": 10
+						}, 
+						{
+							"polys": 156,
+							"texid": 11
+						}, 
+						{
+							"polys": 464,
+							"texid": 12
+						}, 
+						{
+							"polys": 116,
+							"texid": 13
+						}
+					],
 					"name": "angel_swat_grunt",
 					"polys": 3272,
 					"verts": 1731

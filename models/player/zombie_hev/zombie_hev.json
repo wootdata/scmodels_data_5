@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 390,
+							"texid": 0
+						}, 
+						{
+							"polys": 616,
+							"texid": 1
+						}, 
+						{
+							"polys": 625,
+							"texid": 2
+						}, 
+						{
+							"polys": 222,
+							"texid": 3
+						}, 
+						{
+							"polys": 1129,
+							"texid": 4
+						}, 
+						{
+							"polys": 168,
+							"texid": 5
+						}, 
+						{
+							"polys": 54,
+							"texid": 6
+						}, 
+						{
+							"polys": 28,
+							"texid": 7
+						}
+					],
 					"name": "tundras_hev_zombie2",
 					"polys": 3232,
 					"verts": 1681

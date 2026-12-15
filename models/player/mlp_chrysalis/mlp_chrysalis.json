@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2692,
+							"texid": 0
+						}
+					],
 					"name": "body",
 					"polys": 2692,
 					"verts": 1360
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1318,
+							"texid": 1
+						}
+					],
 					"name": "wings",
 					"polys": 1318,
 					"verts": 652
@@ -45,6 +57,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 250,
+							"texid": 2
+						}, 
+						{
+							"polys": 1999,
+							"texid": 3
+						}, 
+						{
+							"polys": 259,
+							"texid": 4
+						}, 
+						{
+							"polys": 259,
+							"texid": 5
+						}
+					],
 					"name": "head",
 					"polys": 2767,
 					"verts": 1526
@@ -55,6 +85,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2855,
+							"texid": 3
+						}
+					],
 					"name": "teeth",
 					"polys": 2855,
 					"verts": 1567
@@ -65,6 +101,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2896,
+							"texid": 6
+						}
+					],
 					"name": "hair",
 					"polys": 2896,
 					"verts": 1434
@@ -75,6 +117,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3088,
+							"texid": 7
+						}
+					],
 					"name": "tail",
 					"polys": 3088,
 					"verts": 1534
@@ -85,6 +133,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2885,
+							"texid": 8
+						}
+					],
 					"name": "curiass",
 					"polys": 2885,
 					"verts": 1717
@@ -95,6 +149,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 732,
+							"texid": 9
+						}
+					],
 					"name": "crown",
 					"polys": 732,
 					"verts": 390
@@ -105,6 +165,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1468,
+							"texid": 8
+						}
+					],
 					"name": "necklace",
 					"polys": 1468,
 					"verts": 736

@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2077,
+							"texid": 0
+						}, 
+						{
+							"polys": 826,
+							"texid": 1
+						}, 
+						{
+							"polys": 38,
+							"texid": 2
+						}
+					],
 					"name": "Whisper_head_maskvariant",
 					"polys": 2941,
 					"verts": 1493
@@ -35,6 +49,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1232,
+							"texid": 0
+						}, 
+						{
+							"polys": 1333,
+							"texid": 1
+						}
+					],
 					"name": "Whisper_body",
 					"polys": 2565,
 					"verts": 1332

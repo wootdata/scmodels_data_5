@@ -4,6 +4,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1138,
+							"texid": 0
+						}, 
+						{
+							"polys": 1298,
+							"texid": 1
+						}, 
+						{
+							"polys": 186,
+							"texid": 2
+						}
+					],
 					"name": "Nekopara_Ethanol_v4_Nekopara_Ethanol_v3_body",
 					"polys": 2622,
 					"verts": 1481
@@ -14,6 +28,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3752,
+							"texid": 0
+						}
+					],
 					"name": "Nekopara_Ethanol_v4_Nekopara_Ethanol_v3_body1",
 					"polys": 3752,
 					"verts": 1896
@@ -24,6 +44,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1629,
+							"texid": 2
+						}, 
+						{
+							"polys": 1129,
+							"texid": 1
+						}, 
+						{
+							"polys": 22,
+							"texid": 3
+						}
+					],
 					"name": "Nekopara_Ethanol_v4_Nekopara_Ethanol_v3_body2",
 					"polys": 2780,
 					"verts": 1512
@@ -34,6 +68,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1690,
+							"texid": 4
+						}, 
+						{
+							"polys": 737,
+							"texid": 5
+						}, 
+						{
+							"polys": 131,
+							"texid": 6
+						}
+					],
 					"name": "Nekopara_Ethanol_v4_Nekopara_Ethanol_v3_head",
 					"polys": 2558,
 					"verts": 1512
@@ -44,6 +92,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1760,
+							"texid": 0
+						}, 
+						{
+							"polys": 3332,
+							"texid": 2
+						}, 
+						{
+							"polys": 934,
+							"texid": 3
+						}, 
+						{
+							"polys": 48,
+							"texid": 1
+						}
+					],
 					"name": "Nekopara_Ethanol_v4_Nekopara_Ethanol_v3_legs",
 					"polys": 6074,
 					"verts": 1615
@@ -54,6 +120,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 738,
+							"texid": 3
+						}
+					],
 					"name": "Nekopara_Ethanol_v4_Nekopara_Ethanol_v3_legs1",
 					"polys": 738,
 					"verts": 386
@@ -64,6 +136,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 322,
+							"texid": 7
+						}, 
+						{
+							"polys": 136,
+							"texid": 1
+						}, 
+						{
+							"polys": 1874,
+							"texid": 8
+						}
+					],
 					"name": "Nekopara_Ethanol_v4_Nekopara_Ethanol_v3_Hair1",
 					"polys": 2332,
 					"verts": 1223
@@ -74,6 +160,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2210,
+							"texid": 8
+						}
+					],
 					"name": "Nekopara_Ethanol_v4_Nekopara_Ethanol_v3_Hair2",
 					"polys": 2210,
 					"verts": 893
@@ -84,6 +176,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 418,
+							"texid": 1
+						}, 
+						{
+							"polys": 216,
+							"texid": 3
+						}
+					],
 					"name": "Nekopara_Ethanol_v4_Nekopara_Ethanol_v3_acce",
 					"polys": 634,
 					"verts": 356
@@ -94,6 +196,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1446,
+							"texid": 1
+						}, 
+						{
+							"polys": 540,
+							"texid": 3
+						}, 
+						{
+							"polys": 748,
+							"texid": 4
+						}, 
+						{
+							"polys": 88,
+							"texid": 2
+						}
+					],
 					"name": "Nekopara_Ethanol_v4_Nekopara_Ethanol_v3_acce1",
 					"polys": 2822,
 					"verts": 1482
@@ -104,6 +224,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 659,
+							"texid": 8
+						}
+					],
 					"name": "Nekopara_Ethanol_v4_Nekopara_Ethanol_v3_shippo",
 					"polys": 659,
 					"verts": 399

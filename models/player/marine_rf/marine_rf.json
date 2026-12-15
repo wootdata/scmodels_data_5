@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 173,
+							"texid": 0
+						}
+					],
 					"name": "demo_legs",
 					"polys": 173,
 					"verts": 92
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 550,
+							"texid": 0
+						}, 
+						{
+							"polys": 10,
+							"texid": 1
+						}
+					],
 					"name": "demo_torso",
 					"polys": 560,
 					"verts": 284

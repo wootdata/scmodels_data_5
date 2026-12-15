@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 403,
+							"texid": 0
+						}, 
+						{
+							"polys": 184,
+							"texid": 1
+						}
+					],
 					"name": "DM_ScientistHi_Luther_Biped1",
 					"polys": 587,
 					"verts": 300

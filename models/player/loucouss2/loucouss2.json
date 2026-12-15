@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 201,
+							"texid": 0
+						}, 
+						{
+							"polys": 269,
+							"texid": 1
+						}
+					],
 					"name": "DMRGrunt_Template_Biped1",
 					"polys": 470,
 					"verts": 251

@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2328,
+							"texid": 0
+						}
+					],
 					"name": "Lhand",
 					"polys": 2328,
 					"verts": 1173
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2328,
+							"texid": 0
+						}
+					],
 					"name": "Rhand",
 					"polys": 2328,
 					"verts": 1173
@@ -40,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2624,
+							"texid": 1
+						}
+					],
 					"name": "top3",
 					"polys": 2624,
 					"verts": 1344
@@ -50,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2468,
+							"texid": 1
+						}
+					],
 					"name": "top2",
 					"polys": 2468,
 					"verts": 1408
@@ -60,6 +84,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1964,
+							"texid": 1
+						}, 
+						{
+							"polys": 60,
+							"texid": 2
+						}
+					],
 					"name": "top1",
 					"polys": 2024,
 					"verts": 1200
@@ -70,6 +104,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1808,
+							"texid": 2
+						}
+					],
 					"name": "kadis",
 					"polys": 1808,
 					"verts": 941
@@ -80,6 +120,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1536,
+							"texid": 3
+						}, 
+						{
+							"polys": 328,
+							"texid": 0
+						}
+					],
 					"name": "head",
 					"polys": 1864,
 					"verts": 607
@@ -90,6 +140,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2927,
+							"texid": 0
+						}
+					],
 					"name": "Lhd",
 					"polys": 2927,
 					"verts": 1624
@@ -100,6 +156,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3009,
+							"texid": 0
+						}
+					],
 					"name": "Rhd",
 					"polys": 3009,
 					"verts": 1676
@@ -110,6 +172,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1600,
+							"texid": 4
+						}
+					],
 					"name": "hair1",
 					"polys": 1600,
 					"verts": 981
@@ -120,6 +188,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2368,
+							"texid": 4
+						}
+					],
 					"name": "Lhair2",
 					"polys": 2368,
 					"verts": 1207
@@ -130,6 +204,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2368,
+							"texid": 4
+						}
+					],
 					"name": "Rhair2",
 					"polys": 2368,
 					"verts": 1207
@@ -140,6 +220,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 672,
+							"texid": 4
+						}
+					],
 					"name": "hop",
 					"polys": 672,
 					"verts": 348
@@ -150,6 +236,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2682,
+							"texid": 4
+						}
+					],
 					"name": "horn",
 					"polys": 2682,
 					"verts": 1416
@@ -160,6 +252,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3288,
+							"texid": 1
+						}
+					],
 					"name": "skirt",
 					"polys": 3288,
 					"verts": 1856
@@ -170,6 +268,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2800,
+							"texid": 5
+						}
+					],
 					"name": "tail",
 					"polys": 2800,
 					"verts": 1418
@@ -180,6 +284,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2608,
+							"texid": 6
+						}
+					],
 					"name": "pantie",
 					"polys": 2608,
 					"verts": 1256
@@ -190,6 +300,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2080,
+							"texid": 0
+						}
+					],
 					"name": "leg",
 					"polys": 2080,
 					"verts": 1081
@@ -200,6 +316,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3704,
+							"texid": 1
+						}
+					],
 					"name": "stoking",
 					"polys": 3704,
 					"verts": 1914
@@ -210,6 +332,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2788,
+							"texid": 1
+						}
+					],
 					"name": "Lboot",
 					"polys": 2788,
 					"verts": 1513
@@ -220,6 +348,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2788,
+							"texid": 1
+						}
+					],
 					"name": "Rboot",
 					"polys": 2788,
 					"verts": 1516

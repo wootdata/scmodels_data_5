@@ -25,11 +25,31 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1048,
+							"texid": 0
+						}, 
+						{
+							"polys": 516,
+							"texid": 1
+						}
+					],
 					"name": "goku",
 					"polys": 1564,
 					"verts": 827
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 1048,
+							"texid": 0
+						}, 
+						{
+							"polys": 2078,
+							"texid": 1
+						}
+					],
 					"name": "gokuhigh",
 					"polys": 3126,
 					"verts": 1654

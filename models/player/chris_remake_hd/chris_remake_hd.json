@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1752,
+							"texid": 0
+						}
+					],
 					"name": "Chris_Pants",
 					"polys": 1752,
 					"verts": 925
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1681,
+							"texid": 1
+						}
+					],
 					"name": "Chris_Kit",
 					"polys": 1681,
 					"verts": 1214
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1388,
+							"texid": 2
+						}
+					],
 					"name": "Chris_Kevlar",
 					"polys": 1388,
 					"verts": 885
@@ -55,6 +73,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1184,
+							"texid": 3
+						}, 
+						{
+							"polys": 8,
+							"texid": 1
+						}, 
+						{
+							"polys": 504,
+							"texid": 4
+						}
+					],
 					"name": "Chris_Hands",
 					"polys": 1696,
 					"verts": 879
@@ -65,6 +97,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 860,
+							"texid": 5
+						}, 
+						{
+							"polys": 821,
+							"texid": 6
+						}, 
+						{
+							"polys": 112,
+							"texid": 7
+						}, 
+						{
+							"polys": 186,
+							"texid": 8
+						}, 
+						{
+							"polys": 274,
+							"texid": 9
+						}
+					],
 					"name": "Chris_Head",
 					"polys": 2253,
 					"verts": 1165
@@ -75,6 +129,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2215,
+							"texid": 10
+						}
+					],
 					"name": "Chris_Face",
 					"polys": 2215,
 					"verts": 1139

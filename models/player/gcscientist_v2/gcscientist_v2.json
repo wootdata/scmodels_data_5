@@ -20,11 +20,39 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 152,
+							"texid": 0
+						}, 
+						{
+							"polys": 200,
+							"texid": 1
+						}, 
+						{
+							"polys": 300,
+							"texid": 2
+						}
+					],
 					"name": "scientist",
 					"polys": 652,
 					"verts": 340
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 152,
+							"texid": 0
+						}, 
+						{
+							"polys": 200,
+							"texid": 1
+						}, 
+						{
+							"polys": 300,
+							"texid": 2
+						}
+					],
 					"name": "scientist",
 					"polys": 652,
 					"verts": 340

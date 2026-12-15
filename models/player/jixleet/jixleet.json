@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 0
+						}, 
+						{
+							"polys": 772,
+							"texid": 1
+						}
+					],
 					"name": "arab",
 					"polys": 784,
 					"verts": 408

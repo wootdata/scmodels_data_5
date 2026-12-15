@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 108,
+							"texid": 0
+						}, 
+						{
+							"polys": 58,
+							"texid": 1
+						}, 
+						{
+							"polys": 187,
+							"texid": 2
+						}, 
+						{
+							"polys": 87,
+							"texid": 3
+						}, 
+						{
+							"polys": 74,
+							"texid": 4
+						}, 
+						{
+							"polys": 174,
+							"texid": 5
+						}
+					],
 					"name": "terror",
 					"polys": 688,
 					"verts": 350

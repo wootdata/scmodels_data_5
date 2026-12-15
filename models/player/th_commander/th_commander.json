@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 6,
+							"texid": 0
+						}, 
+						{
+							"polys": 6,
+							"texid": 1
+						}, 
+						{
+							"polys": 3,
+							"texid": 2
+						}, 
+						{
+							"polys": 6,
+							"texid": 3
+						}, 
+						{
+							"polys": 12,
+							"texid": 4
+						}, 
+						{
+							"polys": 58,
+							"texid": 5
+						}, 
+						{
+							"polys": 82,
+							"texid": 6
+						}, 
+						{
+							"polys": 422,
+							"texid": 7
+						}
+					],
 					"name": "lrecon_reference",
 					"polys": 595,
 					"verts": 332

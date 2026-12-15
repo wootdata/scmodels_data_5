@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1579,
+							"texid": 0
+						}
+					],
 					"name": "youmu01",
 					"polys": 1579,
 					"verts": 849
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2281,
+							"texid": 0
+						}
+					],
 					"name": "youmu01a",
 					"polys": 2281,
 					"verts": 1331
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2582,
+							"texid": 1
+						}
+					],
 					"name": "youmu03a",
 					"polys": 2582,
 					"verts": 1427
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3680,
+							"texid": 2
+						}
+					],
 					"name": "youmu05",
 					"polys": 3680,
 					"verts": 1951
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2112,
+							"texid": 3
+						}
+					],
 					"name": "youmu02",
 					"polys": 2112,
 					"verts": 1058
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3296,
+							"texid": 4
+						}
+					],
 					"name": "youmu06",
 					"polys": 3296,
 					"verts": 2046
@@ -85,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2804,
+							"texid": 5
+						}
+					],
 					"name": "youmu07",
 					"polys": 2804,
 					"verts": 1590
@@ -95,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 258,
+							"texid": 6
+						}
+					],
 					"name": "youmu08",
 					"polys": 258,
 					"verts": 190
@@ -105,6 +153,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1734,
+							"texid": 7
+						}
+					],
 					"name": "youmu04",
 					"polys": 1734,
 					"verts": 947
@@ -115,6 +169,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2472,
+							"texid": 2
+						}
+					],
 					"name": "youmu05a",
 					"polys": 2472,
 					"verts": 1288
@@ -125,6 +185,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3536,
+							"texid": 1
+						}
+					],
 					"name": "youmu03",
 					"polys": 3536,
 					"verts": 1532
@@ -135,6 +201,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1836,
+							"texid": 1
+						}
+					],
 					"name": "youmu03b",
 					"polys": 1836,
 					"verts": 972
@@ -145,6 +217,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 208,
+							"texid": 0
+						}, 
+						{
+							"polys": 1518,
+							"texid": 4
+						}
+					],
 					"name": "youmu09",
 					"polys": 1726,
 					"verts": 1283
@@ -155,6 +237,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 490,
+							"texid": 1
+						}, 
+						{
+							"polys": 1778,
+							"texid": 4
+						}
+					],
 					"name": "youmu10",
 					"polys": 2268,
 					"verts": 1394

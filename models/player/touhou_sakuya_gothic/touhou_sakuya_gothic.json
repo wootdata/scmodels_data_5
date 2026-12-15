@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 80,
+							"texid": 0
+						}, 
+						{
+							"polys": 2402,
+							"texid": 1
+						}, 
+						{
+							"polys": 509,
+							"texid": 2
+						}
+					],
 					"name": "touhou_sakuya_gothic_head",
 					"polys": 2991,
 					"verts": 1478
@@ -35,6 +49,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2978,
+							"texid": 0
+						}, 
+						{
+							"polys": 532,
+							"texid": 3
+						}
+					],
 					"name": "touhou_sakuya_gothic_body",
 					"polys": 3510,
 					"verts": 1873
@@ -45,6 +69,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 338,
+							"texid": 4
+						}
+					],
 					"name": "touhou_sakuya_gothic_dog",
 					"polys": 338,
 					"verts": 250
@@ -55,6 +85,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1700,
+							"texid": 0
+						}
+					],
 					"name": "touhou_sakuya_gothic_amm",
 					"polys": 1700,
 					"verts": 862
@@ -65,6 +101,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1396,
+							"texid": 0
+						}
+					],
 					"name": "touhou_sakuya_gothic_leg",
 					"polys": 1396,
 					"verts": 715

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 948,
+							"texid": 0
+						}
+					],
 					"name": "ear2",
 					"polys": 948,
 					"verts": 496
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 948,
+							"texid": 1
+						}
+					],
 					"name": "toon_ear2",
 					"polys": 948,
 					"verts": 496
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1244,
+							"texid": 0
+						}
+					],
 					"name": "Hair_b",
 					"polys": 1244,
 					"verts": 630
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1244,
+							"texid": 1
+						}
+					],
 					"name": "toon_h_1",
 					"polys": 1244,
 					"verts": 630
@@ -65,6 +89,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 144,
+							"texid": 2
+						}, 
+						{
+							"polys": 3298,
+							"texid": 3
+						}
+					],
 					"name": "twintail",
 					"polys": 3442,
 					"verts": 1786
@@ -75,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3442,
+							"texid": 1
+						}
+					],
 					"name": "toon_twin",
 					"polys": 3442,
 					"verts": 1786
@@ -85,6 +125,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2115,
+							"texid": 0
+						}
+					],
 					"name": "Hair_f",
 					"polys": 2115,
 					"verts": 1077
@@ -95,6 +141,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2115,
+							"texid": 1
+						}
+					],
 					"name": "toon_h_2",
 					"polys": 2115,
 					"verts": 1080
@@ -105,6 +157,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1106,
+							"texid": 0
+						}
+					],
 					"name": "Hair_s",
 					"polys": 1106,
 					"verts": 556
@@ -115,6 +173,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1106,
+							"texid": 1
+						}
+					],
 					"name": "toon_h_3",
 					"polys": 1106,
 					"verts": 556
@@ -125,6 +189,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1772,
+							"texid": 0
+						}
+					],
 					"name": "Head",
 					"polys": 1772,
 					"verts": 957
@@ -135,6 +205,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 826,
+							"texid": 1
+						}
+					],
 					"name": "Toon1",
 					"polys": 826,
 					"verts": 448
@@ -145,6 +221,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 14,
+							"texid": 4
+						}
+					],
 					"name": "star",
 					"polys": 14,
 					"verts": 13
@@ -155,6 +237,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 500,
+							"texid": 5
+						}, 
+						{
+							"polys": 456,
+							"texid": 6
+						}, 
+						{
+							"polys": 624,
+							"texid": 7
+						}, 
+						{
+							"polys": 334,
+							"texid": 8
+						}, 
+						{
+							"polys": 22,
+							"texid": 9
+						}
+					],
 					"name": "Body",
 					"polys": 1936,
 					"verts": 993
@@ -165,6 +269,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1634,
+							"texid": 10
+						}
+					],
 					"name": "op_l",
 					"polys": 1634,
 					"verts": 822
@@ -175,6 +285,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1634,
+							"texid": 1
+						}
+					],
 					"name": "toon_opl",
 					"polys": 1634,
 					"verts": 822
@@ -185,6 +301,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1634,
+							"texid": 10
+						}
+					],
 					"name": "op_r",
 					"polys": 1634,
 					"verts": 822
@@ -195,6 +317,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1634,
+							"texid": 1
+						}
+					],
 					"name": "toon_opr",
 					"polys": 1634,
 					"verts": 822
@@ -205,6 +333,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1936,
+							"texid": 1
+						}
+					],
 					"name": "toon2",
 					"polys": 1936,
 					"verts": 993
@@ -215,6 +349,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 978,
+							"texid": 11
+						}
+					],
 					"name": "op",
 					"polys": 978,
 					"verts": 491
@@ -225,6 +365,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 978,
+							"texid": 1
+						}
+					],
 					"name": "toon3",
 					"polys": 978,
 					"verts": 497

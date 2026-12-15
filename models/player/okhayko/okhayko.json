@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 314,
+							"texid": 0
+						}, 
+						{
+							"polys": 849,
+							"texid": 1
+						}, 
+						{
+							"polys": 20,
+							"texid": 2
+						}
+					],
 					"name": "SWAT_Okhayko",
 					"polys": 1183,
 					"verts": 791
@@ -35,6 +49,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 18,
+							"texid": 3
+						}
+					],
 					"name": "[TaskForce141]Badge",
 					"polys": 18,
 					"verts": 13
@@ -45,6 +65,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 196,
+							"texid": 4
+						}, 
+						{
+							"polys": 286,
+							"texid": 5
+						}, 
+						{
+							"polys": 168,
+							"texid": 6
+						}, 
+						{
+							"polys": 140,
+							"texid": 7
+						}, 
+						{
+							"polys": 184,
+							"texid": 8
+						}, 
+						{
+							"polys": 80,
+							"texid": 9
+						}
+					],
 					"name": "upper_black_gloves_uniform",
 					"polys": 1054,
 					"verts": 579
@@ -55,6 +101,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 330,
+							"texid": 10
+						}, 
+						{
+							"polys": 260,
+							"texid": 11
+						}, 
+						{
+							"polys": 208,
+							"texid": 12
+						}, 
+						{
+							"polys": 320,
+							"texid": 13
+						}, 
+						{
+							"polys": 78,
+							"texid": 14
+						}, 
+						{
+							"polys": 1138,
+							"texid": 15
+						}
+					],
 					"name": "low_uniform",
 					"polys": 2334,
 					"verts": 1382
@@ -65,6 +137,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2,
+							"texid": 16
+						}, 
+						{
+							"polys": 10,
+							"texid": 17
+						}, 
+						{
+							"polys": 275,
+							"texid": 18
+						}
+					],
 					"name": "prop_hand_equip_red",
 					"polys": 287,
 					"verts": 168
@@ -75,6 +161,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 755,
+							"texid": 19
+						}, 
+						{
+							"polys": 464,
+							"texid": 20
+						}
+					],
 					"name": "prop_bw_mp7",
 					"polys": 1219,
 					"verts": 724

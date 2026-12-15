@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2113,
+							"texid": 0
+						}
+					],
 					"name": "snake3",
 					"polys": 2113,
 					"verts": 1134
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1191,
+							"texid": 0
+						}
+					],
 					"name": "snake4",
 					"polys": 1191,
 					"verts": 722
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1538,
+							"texid": 0
+						}
+					],
 					"name": "snake5",
 					"polys": 1538,
 					"verts": 837
@@ -55,6 +73,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1481,
+							"texid": 1
+						}, 
+						{
+							"polys": 4,
+							"texid": 2
+						}
+					],
 					"name": "snakearm1",
 					"polys": 1485,
 					"verts": 754
@@ -65,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1275,
+							"texid": 3
+						}
+					],
 					"name": "snakearm2",
 					"polys": 1275,
 					"verts": 701
@@ -75,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2257,
+							"texid": 3
+						}
+					],
 					"name": "snakearm3",
 					"polys": 2257,
 					"verts": 1183
@@ -85,6 +125,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2466,
+							"texid": 4
+						}
+					],
 					"name": "snakehead1",
 					"polys": 2466,
 					"verts": 1308
@@ -95,6 +141,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1378,
+							"texid": 4
+						}
+					],
 					"name": "snakehead2",
 					"polys": 1378,
 					"verts": 734
@@ -105,6 +157,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 62,
+							"texid": 5
+						}, 
+						{
+							"polys": 48,
+							"texid": 6
+						}, 
+						{
+							"polys": 180,
+							"texid": 7
+						}, 
+						{
+							"polys": 137,
+							"texid": 8
+						}
+					],
 					"name": "snakestuff",
 					"polys": 427,
 					"verts": 272
@@ -115,6 +185,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1438,
+							"texid": 5
+						}
+					],
 					"name": "snakehair1",
 					"polys": 1438,
 					"verts": 1175
@@ -125,6 +201,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1438,
+							"texid": 9
+						}
+					],
 					"name": "snakehair2",
 					"polys": 1438,
 					"verts": 1175
@@ -135,6 +217,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 638,
+							"texid": 10
+						}, 
+						{
+							"polys": 530,
+							"texid": 11
+						}, 
+						{
+							"polys": 341,
+							"texid": 12
+						}, 
+						{
+							"polys": 163,
+							"texid": 13
+						}, 
+						{
+							"polys": 312,
+							"texid": 14
+						}, 
+						{
+							"polys": 330,
+							"texid": 15
+						}
+					],
 					"name": "ref1",
 					"polys": 2314,
 					"verts": 1239
@@ -145,6 +253,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 154,
+							"texid": 16
+						}, 
+						{
+							"polys": 228,
+							"texid": 17
+						}, 
+						{
+							"polys": 125,
+							"texid": 18
+						}, 
+						{
+							"polys": 1626,
+							"texid": 19
+						}, 
+						{
+							"polys": 605,
+							"texid": 20
+						}
+					],
 					"name": "ref2",
 					"polys": 2738,
 					"verts": 1577

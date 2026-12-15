@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 668,
+							"texid": 0
+						}, 
+						{
+							"polys": 26,
+							"texid": 1
+						}, 
+						{
+							"polys": 26,
+							"texid": 2
+						}
+					],
 					"name": "Stamp",
 					"polys": 720,
 					"verts": 375

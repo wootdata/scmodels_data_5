@@ -20,6 +20,96 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 284,
+							"texid": 0
+						}, 
+						{
+							"polys": 14,
+							"texid": 1
+						}, 
+						{
+							"polys": 26,
+							"texid": 2
+						}, 
+						{
+							"polys": 16,
+							"texid": 3
+						}, 
+						{
+							"polys": 131,
+							"texid": 4
+						}, 
+						{
+							"polys": 166,
+							"texid": 5
+						}, 
+						{
+							"polys": 40,
+							"texid": 6
+						}, 
+						{
+							"polys": 97,
+							"texid": 7
+						}, 
+						{
+							"polys": 12,
+							"texid": 8
+						}, 
+						{
+							"polys": 38,
+							"texid": 9
+						}, 
+						{
+							"polys": 16,
+							"texid": 10
+						}, 
+						{
+							"polys": 18,
+							"texid": 11
+						}, 
+						{
+							"polys": 30,
+							"texid": 12
+						}, 
+						{
+							"polys": 70,
+							"texid": 13
+						}, 
+						{
+							"polys": 34,
+							"texid": 14
+						}, 
+						{
+							"polys": 48,
+							"texid": 15
+						}, 
+						{
+							"polys": 118,
+							"texid": 16
+						}, 
+						{
+							"polys": 392,
+							"texid": 17
+						}, 
+						{
+							"polys": 104,
+							"texid": 18
+						}, 
+						{
+							"polys": 12,
+							"texid": 19
+						}, 
+						{
+							"polys": 46,
+							"texid": 20
+						}, 
+						{
+							"polys": 289,
+							"texid": 21
+						}
+					],
 					"name": "SHEPHARD",
 					"polys": 2001,
 					"verts": 929

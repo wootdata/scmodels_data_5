@@ -25,6 +25,52 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 610,
+							"texid": 0
+						}, 
+						{
+							"polys": 516,
+							"texid": 1
+						}, 
+						{
+							"polys": 52,
+							"texid": 2
+						}, 
+						{
+							"polys": 64,
+							"texid": 3
+						}, 
+						{
+							"polys": 800,
+							"texid": 4
+						}, 
+						{
+							"polys": 206,
+							"texid": 5
+						}, 
+						{
+							"polys": 54,
+							"texid": 6
+						}, 
+						{
+							"polys": 24,
+							"texid": 7
+						}, 
+						{
+							"polys": 182,
+							"texid": 8
+						}, 
+						{
+							"polys": 460,
+							"texid": 9
+						}, 
+						{
+							"polys": 46,
+							"texid": 10
+						}
+					],
 					"name": "angel_swat_commander",
 					"polys": 3014,
 					"verts": 1589

@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1144,
+							"texid": 0
+						}, 
+						{
+							"polys": 144,
+							"texid": 1
+						}, 
+						{
+							"polys": 24,
+							"texid": 2
+						}, 
+						{
+							"polys": 8,
+							"texid": 3
+						}, 
+						{
+							"polys": 566,
+							"texid": 4
+						}
+					],
 					"name": "leilei",
 					"polys": 1886,
 					"verts": 964

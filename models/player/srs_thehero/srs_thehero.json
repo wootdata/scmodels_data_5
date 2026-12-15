@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 551,
+							"texid": 0
+						}, 
+						{
+							"polys": 526,
+							"texid": 1
+						}, 
+						{
+							"polys": 230,
+							"texid": 2
+						}, 
+						{
+							"polys": 108,
+							"texid": 3
+						}
+					],
 					"name": "samuel_ref2",
 					"polys": 1415,
 					"verts": 758

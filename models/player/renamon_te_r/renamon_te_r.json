@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1222,
+							"texid": 0
+						}
+					],
 					"name": "Rhead2",
 					"polys": 1222,
 					"verts": 629
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 120,
+							"texid": 1
+						}
+					],
 					"name": "Reyes2",
 					"polys": 120,
 					"verts": 74
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1346,
+							"texid": 2
+						}
+					],
 					"name": "Rscarf2",
 					"polys": 1346,
 					"verts": 685
@@ -55,6 +73,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3174,
+							"texid": 2
+						}, 
+						{
+							"polys": 438,
+							"texid": 0
+						}
+					],
 					"name": "Rbody2",
 					"polys": 3612,
 					"verts": 1846
@@ -65,6 +93,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1348,
+							"texid": 2
+						}, 
+						{
+							"polys": 1588,
+							"texid": 0
+						}
+					],
 					"name": "Rbody21",
 					"polys": 2936,
 					"verts": 1516

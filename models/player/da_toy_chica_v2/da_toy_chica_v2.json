@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2304,
+							"texid": 0
+						}
+					],
 					"name": "piernas",
 					"polys": 2304,
 					"verts": 1164
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2475,
+							"texid": 0
+						}
+					],
 					"name": "manos",
 					"polys": 2475,
 					"verts": 1299
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2652,
+							"texid": 1
+						}
+					],
 					"name": "head2",
 					"polys": 2652,
 					"verts": 1373
@@ -55,6 +73,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 288,
+							"texid": 2
+						}, 
+						{
+							"polys": 508,
+							"texid": 3
+						}, 
+						{
+							"polys": 1520,
+							"texid": 4
+						}
+					],
 					"name": "eyes2",
 					"polys": 2316,
 					"verts": 1136
@@ -65,6 +97,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3384,
+							"texid": 0
+						}
+					],
 					"name": "pelvis",
 					"polys": 3384,
 					"verts": 1798
@@ -75,6 +113,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2526,
+							"texid": 0
+						}
+					],
 					"name": "upper2",
 					"polys": 2526,
 					"verts": 1325

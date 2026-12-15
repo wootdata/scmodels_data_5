@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 616,
+							"texid": 0
+						}, 
+						{
+							"polys": 564,
+							"texid": 1
+						}, 
+						{
+							"polys": 140,
+							"texid": 2
+						}, 
+						{
+							"polys": 659,
+							"texid": 3
+						}, 
+						{
+							"polys": 18,
+							"texid": 4
+						}, 
+						{
+							"polys": 452,
+							"texid": 5
+						}, 
+						{
+							"polys": 180,
+							"texid": 6
+						}, 
+						{
+							"polys": 135,
+							"texid": 7
+						}, 
+						{
+							"polys": 320,
+							"texid": 8
+						}
+					],
 					"name": "marine",
 					"polys": 3084,
 					"verts": 1788

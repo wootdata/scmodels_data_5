@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 573,
+							"texid": 0
+						}, 
+						{
+							"polys": 406,
+							"texid": 1
+						}, 
+						{
+							"polys": 448,
+							"texid": 2
+						}
+					],
 					"name": "scientist_torso_male_wht_ref",
 					"polys": 1427,
 					"verts": 725
@@ -35,6 +49,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2,
+							"texid": 0
+						}, 
+						{
+							"polys": 719,
+							"texid": 3
+						}, 
+						{
+							"polys": 150,
+							"texid": 4
+						}, 
+						{
+							"polys": 22,
+							"texid": 5
+						}, 
+						{
+							"polys": 32,
+							"texid": 6
+						}
+					],
 					"name": "scientist_head_Rosenberg_ref",
 					"polys": 925,
 					"verts": 496
@@ -45,6 +81,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 78,
+							"texid": 7
+						}, 
+						{
+							"polys": 404,
+							"texid": 1
+						}, 
+						{
+							"polys": 488,
+							"texid": 0
+						}
+					],
 					"name": "scientist_legs_male_ref",
 					"polys": 970,
 					"verts": 494
@@ -55,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 20,
+							"texid": 8
+						}
+					],
 					"name": "scientist_head_Rosenberg_lenses_ref",
 					"polys": 20,
 					"verts": 28

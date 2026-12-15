@@ -20,6 +20,64 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 86,
+							"texid": 0
+						}, 
+						{
+							"polys": 22,
+							"texid": 1
+						}, 
+						{
+							"polys": 80,
+							"texid": 2
+						}, 
+						{
+							"polys": 33,
+							"texid": 3
+						}, 
+						{
+							"polys": 27,
+							"texid": 4
+						}, 
+						{
+							"polys": 32,
+							"texid": 5
+						}, 
+						{
+							"polys": 40,
+							"texid": 6
+						}, 
+						{
+							"polys": 25,
+							"texid": 7
+						}, 
+						{
+							"polys": 22,
+							"texid": 8
+						}, 
+						{
+							"polys": 32,
+							"texid": 9
+						}, 
+						{
+							"polys": 26,
+							"texid": 10
+						}, 
+						{
+							"polys": 55,
+							"texid": 11
+						}, 
+						{
+							"polys": 89,
+							"texid": 12
+						}, 
+						{
+							"polys": 82,
+							"texid": 13
+						}
+					],
 					"name": "scig",
 					"polys": 651,
 					"verts": 348

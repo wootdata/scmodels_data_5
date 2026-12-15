@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 537,
+							"texid": 0
+						}, 
+						{
+							"polys": 392,
+							"texid": 1
+						}, 
+						{
+							"polys": 606,
+							"texid": 2
+						}, 
+						{
+							"polys": 444,
+							"texid": 3
+						}, 
+						{
+							"polys": 92,
+							"texid": 4
+						}, 
+						{
+							"polys": 325,
+							"texid": 5
+						}, 
+						{
+							"polys": 155,
+							"texid": 6
+						}, 
+						{
+							"polys": 30,
+							"texid": 7
+						}
+					],
 					"name": "SoG_body",
 					"polys": 2581,
 					"verts": 1332
@@ -35,6 +69,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 270,
+							"texid": 8
+						}, 
+						{
+							"polys": 544,
+							"texid": 5
+						}, 
+						{
+							"polys": 714,
+							"texid": 9
+						}, 
+						{
+							"polys": 374,
+							"texid": 10
+						}, 
+						{
+							"polys": 84,
+							"texid": 11
+						}, 
+						{
+							"polys": 326,
+							"texid": 12
+						}, 
+						{
+							"polys": 599,
+							"texid": 13
+						}, 
+						{
+							"polys": 44,
+							"texid": 14
+						}, 
+						{
+							"polys": 76,
+							"texid": 15
+						}
+					],
 					"name": "SoG_head",
 					"polys": 3031,
 					"verts": 1828

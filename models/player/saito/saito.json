@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1140,
+							"texid": 0
+						}, 
+						{
+							"polys": 356,
+							"texid": 1
+						}
+					],
 					"name": "saito",
 					"polys": 1496,
 					"verts": 806

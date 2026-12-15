@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1188,
+							"texid": 0
+						}, 
+						{
+							"polys": 293,
+							"texid": 1
+						}
+					],
 					"name": "body",
 					"polys": 1481,
 					"verts": 778
@@ -35,6 +45,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 2
+						}, 
+						{
+							"polys": 77,
+							"texid": 3
+						}, 
+						{
+							"polys": 539,
+							"texid": 4
+						}, 
+						{
+							"polys": 24,
+							"texid": 5
+						}, 
+						{
+							"polys": 48,
+							"texid": 6
+						}, 
+						{
+							"polys": 48,
+							"texid": 7
+						}
+					],
 					"name": "kate_head",
 					"polys": 748,
 					"verts": 433
@@ -45,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 25,
+							"texid": 8
+						}
+					],
 					"name": "kate_head_glass",
 					"polys": 25,
 					"verts": 32

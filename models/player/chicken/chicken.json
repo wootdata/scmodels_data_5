@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 260,
+							"texid": 0
+						}
+					],
 					"name": "chicken",
 					"polys": 260,
 					"verts": 130

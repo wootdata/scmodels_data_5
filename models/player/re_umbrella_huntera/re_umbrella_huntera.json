@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1607,
+							"texid": 0
+						}
+					],
 					"name": "0_hunter",
 					"polys": 1607,
 					"verts": 818

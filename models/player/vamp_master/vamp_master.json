@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 858,
+							"texid": 0
+						}, 
+						{
+							"polys": 327,
+							"texid": 1
+						}
+					],
 					"name": "selene_reference",
 					"polys": 1185,
 					"verts": 623

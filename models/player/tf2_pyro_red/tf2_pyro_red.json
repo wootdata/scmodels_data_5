@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1054,
+							"texid": 0
+						}
+					],
 					"name": "pyro_head",
 					"polys": 1054,
 					"verts": 545
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1512,
+							"texid": 0
+						}
+					],
 					"name": "pyro_chest",
 					"polys": 1512,
 					"verts": 775
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 895,
+							"texid": 0
+						}
+					],
 					"name": "pyro_leg",
 					"polys": 895,
 					"verts": 471
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 741,
+							"texid": 0
+						}
+					],
 					"name": "stuff",
 					"polys": 741,
 					"verts": 425

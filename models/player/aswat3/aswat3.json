@@ -20,6 +20,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 134,
+							"texid": 0
+						}, 
+						{
+							"polys": 85,
+							"texid": 1
+						}, 
+						{
+							"polys": 44,
+							"texid": 2
+						}, 
+						{
+							"polys": 27,
+							"texid": 3
+						}, 
+						{
+							"polys": 104,
+							"texid": 4
+						}, 
+						{
+							"polys": 9,
+							"texid": 5
+						}, 
+						{
+							"polys": 50,
+							"texid": 6
+						}, 
+						{
+							"polys": 40,
+							"texid": 7
+						}
+					],
 					"name": "GERMAN_Reference1",
 					"polys": 493,
 					"verts": 267
@@ -30,6 +64,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 8
+						}
+					],
 					"name": "BARNEY2_Template_Biped5(Hlstr)",
 					"polys": 12,
 					"verts": 8

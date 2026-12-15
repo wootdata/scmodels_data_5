@@ -25,16 +25,45 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1502,
+							"texid": 0
+						}, 
+						{
+							"polys": 224,
+							"texid": 1
+						}, 
+						{
+							"polys": 672,
+							"texid": 2
+						}
+					],
 					"name": "Hot_Glasses",
 					"polys": 2398,
 					"verts": 1213
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 1502,
+							"texid": 0
+						}, 
+						{
+							"polys": 224,
+							"texid": 1
+						}, 
+						{
+							"polys": 672,
+							"texid": 2
+						}
+					],
 					"name": "Hot_Glasses",
 					"polys": 2398,
 					"verts": 1213
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
@@ -45,6 +74,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3425,
+							"texid": 3
+						}
+					],
 					"name": "body",
 					"polys": 3425,
 					"verts": 1725
@@ -55,6 +90,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 292,
+							"texid": 4
+						}, 
+						{
+							"polys": 932,
+							"texid": 5
+						}
+					],
 					"name": "eyes",
 					"polys": 1224,
 					"verts": 672
@@ -65,6 +110,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1720,
+							"texid": 3
+						}
+					],
 					"name": "Hands",
 					"polys": 1720,
 					"verts": 874
@@ -75,6 +126,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3154,
+							"texid": 6
+						}
+					],
 					"name": "Shoes",
 					"polys": 3154,
 					"verts": 1756
@@ -85,6 +142,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 786,
+							"texid": 7
+						}, 
+						{
+							"polys": 1057,
+							"texid": 3
+						}
+					],
 					"name": "Teeth",
 					"polys": 1843,
 					"verts": 1096
@@ -95,6 +162,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 216,
+							"texid": 3
+						}
+					],
 					"name": "Tongue_default",
 					"polys": 216,
 					"verts": 116

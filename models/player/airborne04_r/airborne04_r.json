@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 8,
+							"texid": 0
+						}, 
+						{
+							"polys": 1516,
+							"texid": 1
+						}, 
+						{
+							"polys": 8,
+							"texid": 2
+						}, 
+						{
+							"polys": 168,
+							"texid": 3
+						}
+					],
 					"name": "airborne_head",
 					"polys": 1700,
 					"verts": 900
@@ -35,6 +53,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 808,
+							"texid": 4
+						}
+					],
 					"name": "airborne_rocketgear",
 					"polys": 808,
 					"verts": 420
@@ -45,6 +69,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1225,
+							"texid": 5
+						}, 
+						{
+							"polys": 1096,
+							"texid": 6
+						}
+					],
 					"name": "airborne_chest",
 					"polys": 2321,
 					"verts": 1191
@@ -55,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1078,
+							"texid": 6
+						}
+					],
 					"name": "airborne_leg",
 					"polys": 1078,
 					"verts": 545

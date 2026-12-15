@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 585,
+							"texid": 0
+						}, 
+						{
+							"polys": 39,
+							"texid": 1
+						}
+					],
 					"name": "5sanchez",
 					"polys": 624,
 					"verts": 358

@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 628,
+							"texid": 0
+						}, 
+						{
+							"polys": 1263,
+							"texid": 1
+						}, 
+						{
+							"polys": 156,
+							"texid": 2
+						}, 
+						{
+							"polys": 348,
+							"texid": 3
+						}, 
+						{
+							"polys": 629,
+							"texid": 4
+						}, 
+						{
+							"polys": 568,
+							"texid": 5
+						}
+					],
 					"name": "rpdbody",
 					"polys": 3592,
 					"verts": 1968
@@ -35,6 +61,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 955,
+							"texid": 6
+						}, 
+						{
+							"polys": 681,
+							"texid": 7
+						}
+					],
 					"name": "rpdhead",
 					"polys": 1636,
 					"verts": 1001

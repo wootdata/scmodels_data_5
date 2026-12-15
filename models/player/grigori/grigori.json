@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 175,
+							"texid": 0
+						}, 
+						{
+							"polys": 4,
+							"texid": 1
+						}, 
+						{
+							"polys": 6,
+							"texid": 2
+						}, 
+						{
+							"polys": 630,
+							"texid": 3
+						}, 
+						{
+							"polys": 2138,
+							"texid": 4
+						}
+					],
 					"name": "Grigori",
 					"polys": 2953,
 					"verts": 1559
@@ -35,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1341,
+							"texid": 5
+						}
+					],
 					"name": "Gun1",
 					"polys": 1341,
 					"verts": 754

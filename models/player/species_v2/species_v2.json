@@ -20,11 +20,31 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 702,
+							"texid": 0
+						}, 
+						{
+							"polys": 116,
+							"texid": 1
+						}
+					],
 					"name": "dph",
 					"polys": 818,
 					"verts": 418
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 702,
+							"texid": 0
+						}, 
+						{
+							"polys": 116,
+							"texid": 1
+						}
+					],
 					"name": "dph",
 					"polys": 818,
 					"verts": 418

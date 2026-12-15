@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1023,
+							"texid": 0
+						}
+					],
 					"name": "references/STALKERs/STALKER_AntigasKiller/AntigasKiller_Legs",
 					"polys": 1023,
 					"verts": 552
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 64,
+							"texid": 1
+						}, 
+						{
+							"polys": 3334,
+							"texid": 0
+						}
+					],
 					"name": "references/STALKERs/STALKER_AntigasKiller/AntigasKiller_Torso",
 					"polys": 3398,
 					"verts": 1797

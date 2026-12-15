@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1338,
+							"texid": 0
+						}, 
+						{
+							"polys": 1752,
+							"texid": 1
+						}, 
+						{
+							"polys": 36,
+							"texid": 2
+						}
+					],
 					"name": "Yoshi1",
 					"polys": 3126,
 					"verts": 1615
@@ -30,6 +44,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2546,
+							"texid": 0
+						}
+					],
 					"name": "Yoshi2",
 					"polys": 2546,
 					"verts": 1299
@@ -40,6 +60,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1544,
+							"texid": 0
+						}
+					],
 					"name": "Yoshi3",
 					"polys": 1544,
 					"verts": 795

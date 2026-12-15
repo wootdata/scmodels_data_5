@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 584,
+							"texid": 0
+						}
+					],
 					"name": "eva",
 					"polys": 584,
 					"verts": 312

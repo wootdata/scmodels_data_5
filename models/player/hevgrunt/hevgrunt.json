@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 992,
+							"texid": 0
+						}, 
+						{
+							"polys": 448,
+							"texid": 1
+						}, 
+						{
+							"polys": 639,
+							"texid": 2
+						}, 
+						{
+							"polys": 163,
+							"texid": 3
+						}, 
+						{
+							"polys": 77,
+							"texid": 4
+						}, 
+						{
+							"polys": 46,
+							"texid": 5
+						}
+					],
 					"name": "old_torso",
 					"polys": 2365,
 					"verts": 1233

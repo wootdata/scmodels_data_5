@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 70,
+							"texid": 0
+						}, 
+						{
+							"polys": 145,
+							"texid": 1
+						}, 
+						{
+							"polys": 300,
+							"texid": 2
+						}, 
+						{
+							"polys": 371,
+							"texid": 3
+						}
+					],
 					"name": "Militia guerilla",
 					"polys": 886,
 					"verts": 432

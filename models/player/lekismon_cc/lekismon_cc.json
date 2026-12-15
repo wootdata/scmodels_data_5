@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1578,
+							"texid": 0
+						}
+					],
 					"name": "LHands1",
 					"polys": 1578,
 					"verts": 906
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3240,
+							"texid": 0
+						}, 
+						{
+							"polys": 22,
+							"texid": 1
+						}
+					],
 					"name": "Lbody1",
 					"polys": 3262,
 					"verts": 1757
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2124,
+							"texid": 0
+						}
+					],
 					"name": "LHelment1",
 					"polys": 2124,
 					"verts": 1221
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1040,
+							"texid": 0
+						}
+					],
 					"name": "LBlue1",
 					"polys": 1040,
 					"verts": 567

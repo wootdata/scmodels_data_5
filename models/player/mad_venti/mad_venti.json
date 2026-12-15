@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 532,
+							"texid": 0
+						}
+					],
 					"name": "000_Hat",
 					"polys": 532,
 					"verts": 268
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 636,
+							"texid": 0
+						}
+					],
 					"name": "00A_Shoes",
 					"polys": 636,
 					"verts": 340
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 88,
+							"texid": 1
+						}
+					],
 					"name": "00C_Skin Around Eyes",
 					"polys": 88,
 					"verts": 88
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1588,
+							"texid": 1
+						}
+					],
 					"name": "00D_Face",
 					"polys": 1588,
 					"verts": 815
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2900,
+							"texid": 0
+						}
+					],
 					"name": "00E_Body",
 					"polys": 2900,
 					"verts": 1492
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 156,
+							"texid": 1
+						}
+					],
 					"name": "00F_Eye Whites_Teeth",
 					"polys": 156,
 					"verts": 102
@@ -85,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 390,
+							"texid": 1
+						}
+					],
 					"name": "00G_Brows_Lashes",
 					"polys": 390,
 					"verts": 244
@@ -95,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2277,
+							"texid": 2
+						}
+					],
 					"name": "00H_Hair",
 					"polys": 2277,
 					"verts": 1165
@@ -105,6 +153,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 160,
+							"texid": 2
+						}
+					],
 					"name": "00K_Eyes",
 					"polys": 160,
 					"verts": 124
@@ -115,6 +169,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 160,
+							"texid": 2
+						}
+					],
 					"name": "00K_Eyes",
 					"polys": 160,
 					"verts": 124
@@ -125,6 +185,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 36,
+							"texid": 2
+						}
+					],
 					"name": "00L_Eyes +",
 					"polys": 36,
 					"verts": 38
@@ -135,6 +201,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 539,
+							"texid": 3
+						}
+					],
 					"name": "00M_Accessories I",
 					"polys": 539,
 					"verts": 305
@@ -145,6 +217,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 354,
+							"texid": 0
+						}
+					],
 					"name": "001_hatdecor",
 					"polys": 354,
 					"verts": 183
@@ -155,6 +233,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 354,
+							"texid": 0
+						}
+					],
 					"name": "001_hatdecor",
 					"polys": 354,
 					"verts": 183
@@ -165,6 +249,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3288,
+							"texid": 0
+						}
+					],
 					"name": "002_Cape",
 					"polys": 3288,
 					"verts": 1660
@@ -175,6 +265,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1819,
+							"texid": 0
+						}
+					],
 					"name": "003_Shirt",
 					"polys": 1819,
 					"verts": 937
@@ -185,6 +281,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 536,
+							"texid": 0
+						}
+					],
 					"name": "004_Chest Bow",
 					"polys": 536,
 					"verts": 295
@@ -195,6 +297,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 552,
+							"texid": 0
+						}
+					],
 					"name": "005_Corset",
 					"polys": 552,
 					"verts": 313
@@ -205,6 +313,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 136,
+							"texid": 0
+						}
+					],
 					"name": "006_Vision",
 					"polys": 136,
 					"verts": 70
@@ -215,6 +329,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 488,
+							"texid": 3
+						}
+					],
 					"name": "007_Feathers",
 					"polys": 488,
 					"verts": 252
@@ -225,6 +345,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1843,
+							"texid": 0
+						}
+					],
 					"name": "008_Shorts",
 					"polys": 1843,
 					"verts": 983
@@ -235,6 +361,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2234,
+							"texid": 0
+						}
+					],
 					"name": "011_garments",
 					"polys": 2234,
 					"verts": 1257

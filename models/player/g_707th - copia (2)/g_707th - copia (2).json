@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 11,
+							"texid": 0
+						}, 
+						{
+							"polys": 205,
+							"texid": 1
+						}, 
+						{
+							"polys": 12,
+							"texid": 2
+						}, 
+						{
+							"polys": 12,
+							"texid": 3
+						}, 
+						{
+							"polys": 753,
+							"texid": 4
+						}, 
+						{
+							"polys": 160,
+							"texid": 5
+						}
+					],
 					"name": "gsg9",
 					"polys": 1153,
 					"verts": 603
@@ -35,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 80,
+							"texid": 6
+						}
+					],
 					"name": "defuse",
 					"polys": 80,
 					"verts": 44
@@ -45,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 44,
+							"texid": 7
+						}
+					],
 					"name": "bomb",
 					"polys": 44,
 					"verts": 24

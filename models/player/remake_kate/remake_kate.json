@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 604,
+							"texid": 1
+						}, 
+						{
+							"polys": 508,
+							"texid": 2
+						}, 
+						{
+							"polys": 463,
+							"texid": 3
+						}, 
+						{
+							"polys": 448,
+							"texid": 4
+						}
+					],
 					"name": "kate1",
 					"polys": 2023,
 					"verts": 1060
@@ -35,6 +53,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 765,
+							"texid": 5
+						}, 
+						{
+							"polys": 178,
+							"texid": 6
+						}, 
+						{
+							"polys": 122,
+							"texid": 7
+						}, 
+						{
+							"polys": 81,
+							"texid": 8
+						}, 
+						{
+							"polys": 112,
+							"texid": 9
+						}, 
+						{
+							"polys": 346,
+							"texid": 10
+						}, 
+						{
+							"polys": 61,
+							"texid": 0
+						}, 
+						{
+							"polys": 64,
+							"texid": 11
+						}, 
+						{
+							"polys": 64,
+							"texid": 12
+						}, 
+						{
+							"polys": 80,
+							"texid": 3
+						}
+					],
 					"name": "kate2",
 					"polys": 1873,
 					"verts": 1039

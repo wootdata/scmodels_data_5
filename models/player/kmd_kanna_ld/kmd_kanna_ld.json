@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 119,
+							"texid": 0
+						}
+					],
 					"name": "kmd_kanna_Rhand",
 					"polys": 119,
 					"verts": 65
@@ -30,6 +36,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 688,
+							"texid": 1
+						}, 
+						{
+							"polys": 25,
+							"texid": 2
+						}
+					],
 					"name": "kmd_kanna_top2",
 					"polys": 713,
 					"verts": 499
@@ -40,6 +56,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 83,
+							"texid": 2
+						}
+					],
 					"name": "kmd_kanna_kadis",
 					"polys": 83,
 					"verts": 52
@@ -50,6 +72,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 23,
+							"texid": 3
+						}
+					],
 					"name": "kmd_kanna_head",
 					"polys": 23,
 					"verts": 25
@@ -60,6 +88,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 507,
+							"texid": 0
+						}
+					],
 					"name": "kmd_kanna_Lhd",
 					"polys": 507,
 					"verts": 362
@@ -70,6 +104,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 147,
+							"texid": 4
+						}
+					],
 					"name": "kmd_kanna_hair1",
 					"polys": 147,
 					"verts": 125
@@ -80,6 +120,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 193,
+							"texid": 4
+						}
+					],
 					"name": "kmd_kanna_Rhair2",
 					"polys": 193,
 					"verts": 108
@@ -90,6 +136,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 174,
+							"texid": 4
+						}
+					],
 					"name": "kmd_kanna_hop",
 					"polys": 174,
 					"verts": 99
@@ -100,6 +152,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 218,
+							"texid": 4
+						}
+					],
 					"name": "kmd_kanna_horn",
 					"polys": 218,
 					"verts": 148
@@ -110,6 +168,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 33,
+							"texid": 1
+						}
+					],
 					"name": "kmd_kanna_skirt",
 					"polys": 33,
 					"verts": 33
@@ -120,6 +184,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 100,
+							"texid": 5
+						}
+					],
 					"name": "kmd_kanna_tail",
 					"polys": 100,
 					"verts": 72
@@ -130,6 +200,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 211,
+							"texid": 6
+						}, 
+						{
+							"polys": 91,
+							"texid": 0
+						}
+					],
 					"name": "kmd_kanna_pantie",
 					"polys": 302,
 					"verts": 170
@@ -140,6 +220,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 146,
+							"texid": 1
+						}
+					],
 					"name": "kmd_kanna_stoking",
 					"polys": 146,
 					"verts": 113
@@ -150,6 +236,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 258,
+							"texid": 1
+						}
+					],
 					"name": "kmd_kanna_Rboot",
 					"polys": 258,
 					"verts": 217

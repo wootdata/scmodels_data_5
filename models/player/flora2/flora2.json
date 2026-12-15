@@ -15,6 +15,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2824,
+							"texid": 0
+						}
+					],
 					"name": "trg_buffclassb",
 					"polys": 2824,
 					"verts": 1451
@@ -25,6 +31,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1767,
+							"texid": 0
+						}
+					],
 					"name": "trg_buffclassb2",
 					"polys": 1767,
 					"verts": 1009

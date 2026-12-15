@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1506,
+							"texid": 0
+						}
+					],
 					"name": "Head",
 					"polys": 1506,
 					"verts": 830
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1144,
+							"texid": 0
+						}, 
+						{
+							"polys": 712,
+							"texid": 1
+						}
+					],
 					"name": "Head_Misc",
 					"polys": 1856,
 					"verts": 1013
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1342,
+							"texid": 0
+						}
+					],
 					"name": "Head_Misc2",
 					"polys": 1342,
 					"verts": 866
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1210,
+							"texid": 0
+						}
+					],
 					"name": "Neck",
 					"polys": 1210,
 					"verts": 666
@@ -65,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1464,
+							"texid": 2
+						}
+					],
 					"name": "Hair_back",
 					"polys": 1464,
 					"verts": 771
@@ -75,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2096,
+							"texid": 2
+						}
+					],
 					"name": "Hair_F",
 					"polys": 2096,
 					"verts": 1161
@@ -85,6 +125,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 734,
+							"texid": 2
+						}
+					],
 					"name": "Hair_Inner",
 					"polys": 734,
 					"verts": 432
@@ -95,6 +141,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1570,
+							"texid": 2
+						}
+					],
 					"name": "Hair_Side1",
 					"polys": 1570,
 					"verts": 817
@@ -105,6 +157,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1068,
+							"texid": 3
+						}
+					],
 					"name": "HairAcc",
 					"polys": 1068,
 					"verts": 740
@@ -115,6 +173,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1356,
+							"texid": 3
+						}
+					],
 					"name": "Body_Accs",
 					"polys": 1356,
 					"verts": 742
@@ -125,6 +189,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1020,
+							"texid": 3
+						}
+					],
 					"name": "Body_Cape",
 					"polys": 1020,
 					"verts": 590
@@ -135,6 +205,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 632,
+							"texid": 3
+						}
+					],
 					"name": "Body_Collar",
 					"polys": 632,
 					"verts": 361
@@ -145,6 +221,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1728,
+							"texid": 3
+						}
+					],
 					"name": "Body_Corset_Acc1",
 					"polys": 1728,
 					"verts": 920
@@ -155,6 +237,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 894,
+							"texid": 3
+						}
+					],
 					"name": "Body_Corset1",
 					"polys": 894,
 					"verts": 506
@@ -165,6 +253,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1256,
+							"texid": 3
+						}
+					],
 					"name": "Body_Corset2",
 					"polys": 1256,
 					"verts": 774
@@ -175,6 +269,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1316,
+							"texid": 3
+						}
+					],
 					"name": "Body_Corset3",
 					"polys": 1316,
 					"verts": 795
@@ -185,6 +285,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1056,
+							"texid": 3
+						}
+					],
 					"name": "Body_Corset4",
 					"polys": 1056,
 					"verts": 674
@@ -195,6 +301,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1136,
+							"texid": 3
+						}
+					],
 					"name": "Body_Corset5",
 					"polys": 1136,
 					"verts": 714
@@ -205,6 +317,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1030,
+							"texid": 3
+						}
+					],
 					"name": "Body_Legs1",
 					"polys": 1030,
 					"verts": 540
@@ -215,6 +333,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1440,
+							"texid": 3
+						}
+					],
 					"name": "Body_Legs2",
 					"polys": 1440,
 					"verts": 766
@@ -225,6 +349,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1157,
+							"texid": 3
+						}
+					],
 					"name": "Body_LHand1",
 					"polys": 1157,
 					"verts": 664
@@ -235,6 +365,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1205,
+							"texid": 3
+						}
+					],
 					"name": "Body_Lhand2",
 					"polys": 1205,
 					"verts": 687
@@ -245,6 +381,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1157,
+							"texid": 3
+						}
+					],
 					"name": "Body_RHand1",
 					"polys": 1157,
 					"verts": 664
@@ -255,6 +397,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1205,
+							"texid": 3
+						}
+					],
 					"name": "Body_Rhand2",
 					"polys": 1205,
 					"verts": 687
@@ -265,6 +413,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1016,
+							"texid": 3
+						}
+					],
 					"name": "Body_Shoes",
 					"polys": 1016,
 					"verts": 550
@@ -275,6 +429,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1148,
+							"texid": 3
+						}
+					],
 					"name": "Body_Skin",
 					"polys": 1148,
 					"verts": 606
@@ -285,6 +445,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1542,
+							"texid": 3
+						}
+					],
 					"name": "Body_Uppershirt",
 					"polys": 1542,
 					"verts": 802
@@ -295,6 +461,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 666,
+							"texid": 3
+						}
+					],
 					"name": "Body_wing1",
 					"polys": 666,
 					"verts": 342
@@ -305,6 +477,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 968,
+							"texid": 3
+						}
+					],
 					"name": "Body_wing2",
 					"polys": 968,
 					"verts": 504
@@ -315,6 +493,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1480,
+							"texid": 4
+						}
+					],
 					"name": "Halo",
 					"polys": 1480,
 					"verts": 781

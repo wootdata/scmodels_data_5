@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1360,
+							"texid": 0
+						}, 
+						{
+							"polys": 576,
+							"texid": 1
+						}, 
+						{
+							"polys": 1656,
+							"texid": 2
+						}
+					],
 					"name": "body_and_head",
 					"polys": 3592,
 					"verts": 1888
@@ -35,6 +49,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 416,
+							"texid": 1
+						}, 
+						{
+							"polys": 1920,
+							"texid": 3
+						}, 
+						{
+							"polys": 96,
+							"texid": 4
+						}, 
+						{
+							"polys": 1104,
+							"texid": 2
+						}, 
+						{
+							"polys": 224,
+							"texid": 5
+						}
+					],
 					"name": "hat_and_eyes",
 					"polys": 3760,
 					"verts": 1909
@@ -45,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2048,
+							"texid": 0
+						}
+					],
 					"name": "expressions",
 					"polys": 2048,
 					"verts": 1028
@@ -55,6 +97,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2016,
+							"texid": 6
+						}, 
+						{
+							"polys": 1084,
+							"texid": 7
+						}, 
+						{
+							"polys": 312,
+							"texid": 4
+						}
+					],
 					"name": "hair_and_scarf",
 					"polys": 3412,
 					"verts": 1808
@@ -65,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 464,
+							"texid": 1
+						}
+					],
 					"name": "hands",
 					"polys": 464,
 					"verts": 242

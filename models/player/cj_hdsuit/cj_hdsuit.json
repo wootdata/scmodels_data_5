@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 992,
+							"texid": 0
+						}, 
+						{
+							"polys": 448,
+							"texid": 1
+						}, 
+						{
+							"polys": 639,
+							"texid": 2
+						}
+					],
 					"name": "body_LOD0",
 					"polys": 2079,
 					"verts": 1054
@@ -35,6 +49,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 10,
+							"texid": 3
+						}, 
+						{
+							"polys": 756,
+							"texid": 4
+						}
+					],
 					"name": "cj",
 					"polys": 766,
 					"verts": 417

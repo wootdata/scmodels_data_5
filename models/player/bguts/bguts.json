@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 255,
+							"texid": 0
+						}, 
+						{
+							"polys": 942,
+							"texid": 1
+						}, 
+						{
+							"polys": 330,
+							"texid": 2
+						}, 
+						{
+							"polys": 187,
+							"texid": 3
+						}, 
+						{
+							"polys": 62,
+							"texid": 4
+						}, 
+						{
+							"polys": 270,
+							"texid": 5
+						}, 
+						{
+							"polys": 16,
+							"texid": 6
+						}, 
+						{
+							"polys": 32,
+							"texid": 7
+						}
+					],
 					"name": "Guts1",
 					"polys": 2094,
 					"verts": 1459
@@ -35,6 +69,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 148,
+							"texid": 0
+						}, 
+						{
+							"polys": 87,
+							"texid": 4
+						}, 
+						{
+							"polys": 269,
+							"texid": 1
+						}, 
+						{
+							"polys": 106,
+							"texid": 3
+						}, 
+						{
+							"polys": 309,
+							"texid": 2
+						}, 
+						{
+							"polys": 43,
+							"texid": 8
+						}, 
+						{
+							"polys": 188,
+							"texid": 5
+						}, 
+						{
+							"polys": 168,
+							"texid": 7
+						}
+					],
 					"name": "Guts2",
 					"polys": 1318,
 					"verts": 851

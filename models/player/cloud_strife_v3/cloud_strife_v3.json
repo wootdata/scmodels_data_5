@@ -25,6 +25,64 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 456,
+							"texid": 0
+						}, 
+						{
+							"polys": 412,
+							"texid": 1
+						}, 
+						{
+							"polys": 159,
+							"texid": 2
+						}, 
+						{
+							"polys": 107,
+							"texid": 3
+						}, 
+						{
+							"polys": 16,
+							"texid": 4
+						}, 
+						{
+							"polys": 351,
+							"texid": 5
+						}, 
+						{
+							"polys": 78,
+							"texid": 6
+						}, 
+						{
+							"polys": 45,
+							"texid": 7
+						}, 
+						{
+							"polys": 266,
+							"texid": 8
+						}, 
+						{
+							"polys": 212,
+							"texid": 9
+						}, 
+						{
+							"polys": 14,
+							"texid": 10
+						}, 
+						{
+							"polys": 247,
+							"texid": 11
+						}, 
+						{
+							"polys": 521,
+							"texid": 12
+						}, 
+						{
+							"polys": 600,
+							"texid": 13
+						}
+					],
 					"name": "cro01",
 					"polys": 3484,
 					"verts": 1887
@@ -35,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2991,
+							"texid": 14
+						}
+					],
 					"name": "cro02",
 					"polys": 2991,
 					"verts": 1808
@@ -45,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1628,
+							"texid": 14
+						}
+					],
 					"name": "cro03",
 					"polys": 1628,
 					"verts": 988

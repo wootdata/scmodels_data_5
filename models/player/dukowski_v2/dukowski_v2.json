@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 76,
+							"texid": 0
+						}, 
+						{
+							"polys": 72,
+							"texid": 1
+						}, 
+						{
+							"polys": 564,
+							"texid": 2
+						}
+					],
 					"name": "soldier",
 					"polys": 712,
 					"verts": 366

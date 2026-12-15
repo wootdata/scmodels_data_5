@@ -20,6 +20,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 492,
+							"texid": 0
+						}, 
+						{
+							"polys": 675,
+							"texid": 1
+						}, 
+						{
+							"polys": 226,
+							"texid": 2
+						}, 
+						{
+							"polys": 329,
+							"texid": 3
+						}, 
+						{
+							"polys": 28,
+							"texid": 4
+						}, 
+						{
+							"polys": 720,
+							"texid": 5
+						}
+					],
 					"name": "refka",
 					"polys": 2470,
 					"verts": 1261

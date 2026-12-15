@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 90,
+							"texid": 0
+						}, 
+						{
+							"polys": 312,
+							"texid": 1
+						}, 
+						{
+							"polys": 35,
+							"texid": 2
+						}, 
+						{
+							"polys": 9,
+							"texid": 3
+						}, 
+						{
+							"polys": 4,
+							"texid": 4
+						}, 
+						{
+							"polys": 16,
+							"texid": 5
+						}, 
+						{
+							"polys": 246,
+							"texid": 6
+						}, 
+						{
+							"polys": 120,
+							"texid": 7
+						}, 
+						{
+							"polys": 2,
+							"texid": 8
+						}
+					],
 					"name": "recon_heavyarmor5",
 					"polys": 834,
 					"verts": 459

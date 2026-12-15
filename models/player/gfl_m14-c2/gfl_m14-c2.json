@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 384,
+							"texid": 0
+						}, 
+						{
+							"polys": 160,
+							"texid": 1
+						}, 
+						{
+							"polys": 192,
+							"texid": 2
+						}, 
+						{
+							"polys": 64,
+							"texid": 3
+						}, 
+						{
+							"polys": 192,
+							"texid": 4
+						}, 
+						{
+							"polys": 48,
+							"texid": 5
+						}, 
+						{
+							"polys": 1203,
+							"texid": 6
+						}, 
+						{
+							"polys": 96,
+							"texid": 7
+						}, 
+						{
+							"polys": 224,
+							"texid": 8
+						}
+					],
 					"name": "Head",
 					"polys": 2563,
 					"verts": 1492
@@ -35,6 +73,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1702,
+							"texid": 9
+						}, 
+						{
+							"polys": 1491,
+							"texid": 10
+						}
+					],
 					"name": "body_col",
 					"polys": 3193,
 					"verts": 1653
@@ -45,6 +93,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 408,
+							"texid": 11
+						}, 
+						{
+							"polys": 1250,
+							"texid": 9
+						}
+					],
 					"name": "body2",
 					"polys": 1658,
 					"verts": 856
@@ -55,6 +113,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3182,
+							"texid": 12
+						}, 
+						{
+							"polys": 170,
+							"texid": 13
+						}
+					],
 					"name": "hair",
 					"polys": 3352,
 					"verts": 1735
@@ -65,6 +133,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 204,
+							"texid": 12
+						}, 
+						{
+							"polys": 200,
+							"texid": 14
+						}, 
+						{
+							"polys": 1040,
+							"texid": 15
+						}, 
+						{
+							"polys": 196,
+							"texid": 16
+						}, 
+						{
+							"polys": 621,
+							"texid": 17
+						}, 
+						{
+							"polys": 565,
+							"texid": 18
+						}
+					],
 					"name": "fhair",
 					"polys": 2826,
 					"verts": 1638
@@ -75,6 +169,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 184,
+							"texid": 10
+						}, 
+						{
+							"polys": 808,
+							"texid": 19
+						}
+					],
 					"name": "twintails_col",
 					"polys": 992,
 					"verts": 473
@@ -85,6 +189,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 480,
+							"texid": 20
+						}
+					],
 					"name": "skirt_col",
 					"polys": 480,
 					"verts": 160

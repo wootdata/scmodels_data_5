@@ -15,6 +15,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 42,
+							"texid": 0
+						}, 
+						{
+							"polys": 60,
+							"texid": 1
+						}, 
+						{
+							"polys": 52,
+							"texid": 2
+						}, 
+						{
+							"polys": 802,
+							"texid": 3
+						}
+					],
 					"name": "Chaos0_Chaos",
 					"polys": 956,
 					"verts": 550

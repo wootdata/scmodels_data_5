@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 288,
+							"texid": 0
+						}, 
+						{
+							"polys": 466,
+							"texid": 1
+						}
+					],
 					"name": "bert_ref",
 					"polys": 754,
 					"verts": 400

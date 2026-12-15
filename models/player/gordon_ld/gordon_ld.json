@@ -20,6 +20,56 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 240,
+							"texid": 0
+						}, 
+						{
+							"polys": 144,
+							"texid": 1
+						}, 
+						{
+							"polys": 12,
+							"texid": 2
+						}, 
+						{
+							"polys": 42,
+							"texid": 3
+						}, 
+						{
+							"polys": 8,
+							"texid": 4
+						}, 
+						{
+							"polys": 54,
+							"texid": 5
+						}, 
+						{
+							"polys": 16,
+							"texid": 6
+						}, 
+						{
+							"polys": 37,
+							"texid": 7
+						}, 
+						{
+							"polys": 82,
+							"texid": 8
+						}, 
+						{
+							"polys": 12,
+							"texid": 9
+						}, 
+						{
+							"polys": 11,
+							"texid": 10
+						}, 
+						{
+							"polys": 12,
+							"texid": 11
+						}
+					],
 					"name": "gordon_body_ref",
 					"polys": 670,
 					"verts": 367

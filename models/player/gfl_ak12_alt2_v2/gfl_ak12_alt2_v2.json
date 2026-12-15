@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 673,
+							"texid": 0
+						}, 
+						{
+							"polys": 378,
+							"texid": 1
+						}, 
+						{
+							"polys": 564,
+							"texid": 2
+						}
+					],
 					"name": "head",
 					"polys": 1615,
 					"verts": 935
@@ -35,6 +49,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3187,
+							"texid": 3
+						}
+					],
 					"name": "arms",
 					"polys": 3187,
 					"verts": 1717
@@ -45,6 +65,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 322,
+							"texid": 4
+						}, 
+						{
+							"polys": 1838,
+							"texid": 1
+						}
+					],
 					"name": "lowerarmL",
 					"polys": 2160,
 					"verts": 1109
@@ -55,6 +85,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 310,
+							"texid": 4
+						}, 
+						{
+							"polys": 1840,
+							"texid": 1
+						}
+					],
 					"name": "lowerarmR",
 					"polys": 2150,
 					"verts": 1101
@@ -65,6 +105,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 194,
+							"texid": 5
+						}, 
+						{
+							"polys": 3233,
+							"texid": 6
+						}
+					],
 					"name": "hair",
 					"polys": 3427,
 					"verts": 2042
@@ -75,6 +125,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1970,
+							"texid": 1
+						}
+					],
 					"name": "details1",
 					"polys": 1970,
 					"verts": 1306
@@ -85,6 +141,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 191,
+							"texid": 4
+						}, 
+						{
+							"polys": 2475,
+							"texid": 1
+						}
+					],
 					"name": "details2",
 					"polys": 2666,
 					"verts": 1572
@@ -95,6 +161,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2025,
+							"texid": 7
+						}, 
+						{
+							"polys": 494,
+							"texid": 4
+						}
+					],
 					"name": "legs",
 					"polys": 2519,
 					"verts": 1417
@@ -105,6 +181,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 384,
+							"texid": 3
+						}
+					],
 					"name": "glasses",
 					"polys": 384,
 					"verts": 252

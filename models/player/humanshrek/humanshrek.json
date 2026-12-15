@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1512,
+							"texid": 0
+						}
+					],
 					"name": "humshrek",
 					"polys": 1512,
 					"verts": 782

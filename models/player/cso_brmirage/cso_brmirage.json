@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3094,
+							"texid": 0
+						}
+					],
 					"name": "ref_buffclass23s2ct",
 					"polys": 3094,
 					"verts": 1664
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 872,
+							"texid": 0
+						}
+					],
 					"name": "ref_buffclass23s2ct2",
 					"polys": 872,
 					"verts": 445

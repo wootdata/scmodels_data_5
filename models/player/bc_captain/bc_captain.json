@@ -4,6 +4,84 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 44,
+							"texid": 0
+						}, 
+						{
+							"polys": 41,
+							"texid": 1
+						}, 
+						{
+							"polys": 108,
+							"texid": 2
+						}, 
+						{
+							"polys": 76,
+							"texid": 3
+						}, 
+						{
+							"polys": 14,
+							"texid": 4
+						}, 
+						{
+							"polys": 51,
+							"texid": 5
+						}, 
+						{
+							"polys": 34,
+							"texid": 6
+						}, 
+						{
+							"polys": 67,
+							"texid": 7
+						}, 
+						{
+							"polys": 97,
+							"texid": 8
+						}, 
+						{
+							"polys": 13,
+							"texid": 9
+						}, 
+						{
+							"polys": 21,
+							"texid": 10
+						}, 
+						{
+							"polys": 38,
+							"texid": 11
+						}, 
+						{
+							"polys": 38,
+							"texid": 12
+						}, 
+						{
+							"polys": 15,
+							"texid": 13
+						}, 
+						{
+							"polys": 116,
+							"texid": 14
+						}, 
+						{
+							"polys": 79,
+							"texid": 15
+						}, 
+						{
+							"polys": 80,
+							"texid": 16
+						}, 
+						{
+							"polys": 336,
+							"texid": 17
+						}, 
+						{
+							"polys": 48,
+							"texid": 18
+						}
+					],
 					"name": "./reference",
 					"polys": 1316,
 					"verts": 769

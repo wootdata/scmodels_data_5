@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 829,
+							"texid": 0
+						}
+					],
 					"name": "wolfwoodwork",
 					"polys": 829,
 					"verts": 503

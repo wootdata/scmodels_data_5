@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 380,
+							"texid": 0
+						}, 
+						{
+							"polys": 731,
+							"texid": 1
+						}, 
+						{
+							"polys": 80,
+							"texid": 2
+						}, 
+						{
+							"polys": 584,
+							"texid": 3
+						}, 
+						{
+							"polys": 370,
+							"texid": 4
+						}, 
+						{
+							"polys": 144,
+							"texid": 5
+						}, 
+						{
+							"polys": 180,
+							"texid": 6
+						}, 
+						{
+							"polys": 2,
+							"texid": 7
+						}, 
+						{
+							"polys": 157,
+							"texid": 8
+						}
+					],
 					"name": "SC_male_torso_ref",
 					"polys": 2628,
 					"verts": 1186
@@ -35,6 +73,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 188,
+							"texid": 9
+						}, 
+						{
+							"polys": 100,
+							"texid": 10
+						}, 
+						{
+							"polys": 442,
+							"texid": 11
+						}
+					],
 					"name": "SC_barney_head_ref",
 					"polys": 730,
 					"verts": 424
@@ -45,6 +97,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 22,
+							"texid": 8
+						}, 
+						{
+							"polys": 600,
+							"texid": 0
+						}, 
+						{
+							"polys": 210,
+							"texid": 3
+						}, 
+						{
+							"polys": 84,
+							"texid": 12
+						}
+					],
 					"name": "SC_male_legs_ref",
 					"polys": 916,
 					"verts": 509
@@ -55,6 +125,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 224,
+							"texid": 13
+						}, 
+						{
+							"polys": 62,
+							"texid": 14
+						}
+					],
 					"name": "SC_male_beltholster_ref",
 					"polys": 286,
 					"verts": 164

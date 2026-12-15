@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 185,
+							"texid": 0
+						}
+					],
 					"name": "TFC_Pyro_HD_new_pyro_Pyro_legs",
 					"polys": 185,
 					"verts": 97
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 523,
+							"texid": 0
+						}, 
+						{
+							"polys": 6,
+							"texid": 1
+						}
+					],
 					"name": "TFC_Pyro_HD_new_pyro_Pyro_torso",
 					"polys": 529,
 					"verts": 273

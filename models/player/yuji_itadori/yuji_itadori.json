@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1093,
+							"texid": 0
+						}
+					],
 					"name": "Yuji_Lines",
 					"polys": 1093,
 					"verts": 897
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 738,
+							"texid": 1
+						}
+					],
 					"name": "Yuji_Eyes",
 					"polys": 738,
 					"verts": 404
@@ -45,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 296,
+							"texid": 0
+						}, 
+						{
+							"polys": 2382,
+							"texid": 2
+						}
+					],
 					"name": "Yuji_Body1",
 					"polys": 2678,
 					"verts": 1455
@@ -55,6 +77,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 16,
+							"texid": 0
+						}, 
+						{
+							"polys": 2268,
+							"texid": 2
+						}
+					],
 					"name": "Yuji_Body2",
 					"polys": 2284,
 					"verts": 1368
@@ -65,6 +97,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 8,
+							"texid": 0
+						}, 
+						{
+							"polys": 2776,
+							"texid": 2
+						}
+					],
 					"name": "Yuji_Body3",
 					"polys": 2784,
 					"verts": 1550
@@ -75,6 +117,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 8,
+							"texid": 0
+						}, 
+						{
+							"polys": 2776,
+							"texid": 2
+						}
+					],
 					"name": "Yuji_Body4",
 					"polys": 2784,
 					"verts": 1550
@@ -85,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1826,
+							"texid": 2
+						}
+					],
 					"name": "Yuji_Body5",
 					"polys": 1826,
 					"verts": 929
@@ -95,6 +153,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3148,
+							"texid": 2
+						}
+					],
 					"name": "Yuji_Body6",
 					"polys": 3148,
 					"verts": 1624
@@ -105,6 +169,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2038,
+							"texid": 2
+						}
+					],
 					"name": "Yuji_Body7",
 					"polys": 2038,
 					"verts": 1035
@@ -115,6 +185,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2038,
+							"texid": 2
+						}
+					],
 					"name": "Yuji_Body8",
 					"polys": 2038,
 					"verts": 1035
@@ -125,6 +201,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2111,
+							"texid": 3
+						}
+					],
 					"name": "Yuji_Hair1",
 					"polys": 2111,
 					"verts": 1156
@@ -135,6 +217,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3408,
+							"texid": 3
+						}
+					],
 					"name": "Yuji_Hair2",
 					"polys": 3408,
 					"verts": 1841
@@ -145,6 +233,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1559,
+							"texid": 4
+						}
+					],
 					"name": "Yuji_Face1",
 					"polys": 1559,
 					"verts": 879
@@ -155,6 +249,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3850,
+							"texid": 4
+						}
+					],
 					"name": "Yuji_Face2",
 					"polys": 3850,
 					"verts": 2039

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3593,
+							"texid": 0
+						}
+					],
 					"name": "riot1",
 					"polys": 3593,
 					"verts": 1858
@@ -35,6 +41,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 128,
+							"texid": 1
+						}, 
+						{
+							"polys": 1884,
+							"texid": 0
+						}, 
+						{
+							"polys": 1736,
+							"texid": 2
+						}, 
+						{
+							"polys": 85,
+							"texid": 3
+						}
+					],
 					"name": "riot2",
 					"polys": 3833,
 					"verts": 1966

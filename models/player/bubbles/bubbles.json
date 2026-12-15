@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1060,
+							"texid": 0
+						}
+					],
 					"name": "bubbles",
 					"polys": 1060,
 					"verts": 546

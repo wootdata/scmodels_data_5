@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 372,
+							"texid": 0
+						}, 
+						{
+							"polys": 1070,
+							"texid": 1
+						}, 
+						{
+							"polys": 324,
+							"texid": 2
+						}, 
+						{
+							"polys": 285,
+							"texid": 3
+						}, 
+						{
+							"polys": 80,
+							"texid": 4
+						}
+					],
 					"name": "HEV_female_torso_reference",
 					"polys": 2131,
 					"verts": 1085
@@ -35,6 +57,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 165,
+							"texid": 5
+						}, 
+						{
+							"polys": 136,
+							"texid": 6
+						}, 
+						{
+							"polys": 1216,
+							"texid": 7
+						}
+					],
 					"name": "HEV_soi_head_noglasses_reference",
 					"polys": 1517,
 					"verts": 775
@@ -45,6 +81,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 636,
+							"texid": 0
+						}, 
+						{
+							"polys": 1170,
+							"texid": 1
+						}, 
+						{
+							"polys": 22,
+							"texid": 5
+						}, 
+						{
+							"polys": 44,
+							"texid": 3
+						}
+					],
 					"name": "HEV_female_legs_reference",
 					"polys": 1872,
 					"verts": 947

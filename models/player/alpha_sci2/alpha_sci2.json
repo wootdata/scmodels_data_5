@@ -25,6 +25,60 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 86,
+							"texid": 0
+						}, 
+						{
+							"polys": 67,
+							"texid": 1
+						}, 
+						{
+							"polys": 71,
+							"texid": 2
+						}, 
+						{
+							"polys": 6,
+							"texid": 3
+						}, 
+						{
+							"polys": 6,
+							"texid": 4
+						}, 
+						{
+							"polys": 4,
+							"texid": 5
+						}, 
+						{
+							"polys": 18,
+							"texid": 6
+						}, 
+						{
+							"polys": 18,
+							"texid": 7
+						}, 
+						{
+							"polys": 8,
+							"texid": 8
+						}, 
+						{
+							"polys": 8,
+							"texid": 9
+						}, 
+						{
+							"polys": 24,
+							"texid": 10
+						}, 
+						{
+							"polys": 12,
+							"texid": 11
+						}, 
+						{
+							"polys": 10,
+							"texid": 12
+						}
+					],
 					"name": "scibody",
 					"polys": 338,
 					"verts": 177
@@ -35,6 +89,64 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 57,
+							"texid": 13
+						}, 
+						{
+							"polys": 59,
+							"texid": 14
+						}, 
+						{
+							"polys": 6,
+							"texid": 15
+						}, 
+						{
+							"polys": 10,
+							"texid": 16
+						}, 
+						{
+							"polys": 12,
+							"texid": 17
+						}, 
+						{
+							"polys": 12,
+							"texid": 18
+						}, 
+						{
+							"polys": 3,
+							"texid": 19
+						}, 
+						{
+							"polys": 24,
+							"texid": 20
+						}, 
+						{
+							"polys": 4,
+							"texid": 21
+						}, 
+						{
+							"polys": 4,
+							"texid": 22
+						}, 
+						{
+							"polys": 8,
+							"texid": 23
+						}, 
+						{
+							"polys": 4,
+							"texid": 24
+						}, 
+						{
+							"polys": 16,
+							"texid": 25
+						}, 
+						{
+							"polys": 10,
+							"texid": 26
+						}
+					],
 					"name": "nerdhead",
 					"polys": 229,
 					"verts": 137

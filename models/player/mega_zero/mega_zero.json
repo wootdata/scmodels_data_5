@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1967,
+							"texid": 0
+						}
+					],
 					"name": "zero",
 					"polys": 1967,
 					"verts": 1069
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 107,
+							"texid": 0
+						}
+					],
 					"name": "zerohair",
 					"polys": 107,
 					"verts": 57

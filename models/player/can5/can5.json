@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 7,
+							"texid": 0
+						}, 
+						{
+							"polys": 14,
+							"texid": 1
+						}, 
+						{
+							"polys": 7,
+							"texid": 2
+						}, 
+						{
+							"polys": 9,
+							"texid": 3
+						}
+					],
 					"name": "gensoda1",
 					"polys": 37,
 					"verts": 25

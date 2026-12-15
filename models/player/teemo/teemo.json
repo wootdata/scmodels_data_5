@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3201,
+							"texid": 0
+						}
+					],
 					"name": "teemo_base_reference2",
 					"polys": 3201,
 					"verts": 1731

@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 162,
+							"texid": 0
+						}, 
+						{
+							"polys": 675,
+							"texid": 1
+						}
+					],
 					"name": "priest_ref",
 					"polys": 837,
 					"verts": 461

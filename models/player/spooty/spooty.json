@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 718,
+							"texid": 0
+						}
+					],
 					"name": "spooty",
 					"polys": 718,
 					"verts": 361
